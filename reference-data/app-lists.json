@@ -14,6 +14,12 @@
    "group": "INTAKES"
   },
   {
+   "key": "fiber",
+   "label": "Fiber",
+   "unitCategory": "GRAMS",
+   "group": "INTAKES"
+  },
+  {
    "key": "protein",
    "label": "Protein",
    "unitCategory": "GRAMS",
@@ -71,6 +77,12 @@
    "key": "relationships",
    "label": "Relationships",
    "unitCategory": "TIME",
+   "group": "WELLBEING"
+  },
+  {
+   "key": "weight",
+   "label": "Weight",
+   "unitCategory": "WEIGHT",
    "group": "WELLBEING"
   },
   {
