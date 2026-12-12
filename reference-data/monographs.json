@@ -253,11 +253,11 @@
    "evidenceLevel": "WELL_ESTABLISHED",
    "regulatoryStatus": null,
    "regulatoryAsOf": null,
-   "sourceUrl": "https://www.efsa.europa.eu/en/efsajournal/pub/2197",
+   "sourceUrl": "https://food.ec.europa.eu/system/files/2020-12/sci-com_scf_out186_en.pdf",
    "sources": [
     {
-     "name": "EFSA opinion on glycyrrhizinic acid",
-     "url": "https://www.efsa.europa.eu/en/efsajournal/pub/2197",
+     "name": "EU Scientific Committee on Food opinion on glycyrrhizinic acid (2003)",
+     "url": "https://food.ec.europa.eu/system/files/2020-12/sci-com_scf_out186_en.pdf",
      "asOf": null,
      "kind": null
     },
