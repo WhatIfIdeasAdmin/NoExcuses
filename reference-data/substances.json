@@ -7568,6 +7568,17 @@
    "asOf": "2026-12-12"
   },
   {
+   "substanceAId": 640,
+   "substanceBId": 859,
+   "direction": "A_AFFECTS_B",
+   "severity": "SERIOUS",
+   "effect": "Yohimbine raises blood pressure, which works against what lisinopril is prescribed to do.",
+   "management": "Worth raising with the prescriber rather than adjusting anything yourself.",
+   "sourceName": "NCCIH — Yohimbe",
+   "sourceUrl": "https://www.nccih.nih.gov/health/yohimbe",
+   "asOf": "2026-12-13"
+  },
+  {
    "substanceAId": 5,
    "substanceBId": 860,
    "direction": "A_AFFECTS_B",
