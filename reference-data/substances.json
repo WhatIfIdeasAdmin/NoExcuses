@@ -4347,6 +4347,30 @@
    "nutrientId": null,
    "defaultUnit": "mg",
    "isControlled": false
+  },
+  {
+   "id": 421,
+   "code": "FISH_OIL",
+   "name": "Fish oil",
+   "type": "LIPID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false,
+   "mechanisms": [
+    "ANTIPLATELET"
+   ]
+  },
+  {
+   "id": 422,
+   "code": "KRILL_OIL",
+   "name": "Krill oil",
+   "type": "LIPID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false,
+   "mechanisms": [
+    "ANTIPLATELET"
+   ]
   }
  ],
  "aliases": [
@@ -5123,12 +5147,12 @@
   {
    "alias": "fish oil",
    "kind": "COMMON",
-   "substanceId": 402
+   "substanceId": 421
   },
   {
    "alias": "krill oil",
    "kind": "COMMON",
-   "substanceId": 402
+   "substanceId": 422
   },
   {
    "alias": "omega 3",
@@ -12969,6 +12993,16 @@
    "alias": "nr",
    "kind": "COMMON",
    "substanceId": 966
+  },
+  {
+   "alias": "fish oil concentrate",
+   "kind": "COMMON",
+   "substanceId": 421
+  },
+  {
+   "alias": "omega-3 fish oil",
+   "kind": "COMMON",
+   "substanceId": 421
   }
  ],
  "forms": [
