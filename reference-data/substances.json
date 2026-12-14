@@ -2526,6 +2526,1827 @@
    "nutrientId": null,
    "defaultUnit": "mg",
    "isControlled": false
+  },
+  {
+   "id": 1000,
+   "code": "TURMERIC",
+   "name": "Turmeric (root)",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1001,
+   "code": "SENACTIV",
+   "name": "Senactiv (Panax notoginseng + Rosa roxburghii)",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1002,
+   "code": "ASTRAGIN",
+   "name": "AstraGin (Astragalus + Panax notoginseng)",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1003,
+   "code": "PANAX_NOTOGINSENG",
+   "name": "Panax notoginseng (Sanqi)",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1004,
+   "code": "ROSA_ROXBURGHII",
+   "name": "Rosa roxburghii (chestnut rose)",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1005,
+   "code": "ELEUTHERO",
+   "name": "Eleuthero (Siberian ginseng)",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1006,
+   "code": "SUMA",
+   "name": "Suma (Brazilian ginseng)",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1007,
+   "code": "DENDROBIUM",
+   "name": "Dendrobium",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1008,
+   "code": "CISSUS",
+   "name": "Cissus quadrangularis",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1009,
+   "code": "MAITAKE",
+   "name": "Maitake",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1010,
+   "code": "SHIITAKE",
+   "name": "Shiitake",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1300,
+   "code": "AMYLASE",
+   "name": "Amylase",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1301,
+   "code": "LIPASE",
+   "name": "Lipase",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1302,
+   "code": "PROTEASE",
+   "name": "Protease",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1303,
+   "code": "CELLULASE",
+   "name": "Cellulase",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1304,
+   "code": "INVERTASE",
+   "name": "Invertase",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1305,
+   "code": "BETA_CRYPTOXANTHIN",
+   "name": "Beta-cryptoxanthin",
+   "type": "OTHER",
+   "nutrientId": 11120,
+   "defaultUnit": "mcg",
+   "isControlled": false
+  },
+  {
+   "id": 1306,
+   "code": "PIPERINE",
+   "name": "Piperine",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1011,
+   "code": "BLACK_PEPPER",
+   "name": "Black pepper (Piper nigrum)",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1307,
+   "code": "FOS",
+   "name": "Fructo-oligosaccharides (FOS)",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "g",
+   "isControlled": false
+  },
+  {
+   "id": 1308,
+   "code": "ARABINOGALACTAN",
+   "name": "Arabinogalactan (larch)",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "g",
+   "isControlled": false
+  },
+  {
+   "id": 1309,
+   "code": "ACACIA_FIBER",
+   "name": "Acacia fiber (gum arabic)",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "g",
+   "isControlled": false
+  },
+  {
+   "id": 1310,
+   "code": "GBB_ETHYL_ESTER",
+   "name": "Gamma-butyrobetaine ethyl ester HCl",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1311,
+   "code": "POLICOSANOL",
+   "name": "Policosanol",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1012,
+   "code": "SYNEPHRINE",
+   "name": "Synephrine (p-synephrine)",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1013,
+   "code": "POMEGRANATE",
+   "name": "Pomegranate",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1014,
+   "code": "ACEROLA",
+   "name": "Acerola",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1015,
+   "code": "AMLA",
+   "name": "Amla (Indian gooseberry)",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1016,
+   "code": "GOJI",
+   "name": "Goji berry",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1017,
+   "code": "ACAI",
+   "name": "Acai",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1018,
+   "code": "FLAXSEED",
+   "name": "Flaxseed",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "g",
+   "isControlled": false
+  },
+  {
+   "id": 1019,
+   "code": "CAYENNE",
+   "name": "Cayenne pepper",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1600,
+   "code": "LACTOBACILLUS_ACIDOPHILUS",
+   "name": "Lactobacillus acidophilus",
+   "type": "PROBIOTIC",
+   "nutrientId": null,
+   "defaultUnit": "billion CFU",
+   "isControlled": false
+  },
+  {
+   "id": 1601,
+   "code": "LACTOBACILLUS_HELVETICUS",
+   "name": "Lactobacillus helveticus",
+   "type": "PROBIOTIC",
+   "nutrientId": null,
+   "defaultUnit": "billion CFU",
+   "isControlled": false
+  },
+  {
+   "id": 1602,
+   "code": "LACTOBACILLUS_GASSERI",
+   "name": "Lactobacillus gasseri",
+   "type": "PROBIOTIC",
+   "nutrientId": null,
+   "defaultUnit": "billion CFU",
+   "isControlled": false
+  },
+  {
+   "id": 1603,
+   "code": "LACTICASEIBACILLUS_RHAMNOSUS",
+   "name": "Lacticaseibacillus rhamnosus (Lactobacillus rhamnosus)",
+   "type": "PROBIOTIC",
+   "nutrientId": null,
+   "defaultUnit": "billion CFU",
+   "isControlled": false
+  },
+  {
+   "id": 1604,
+   "code": "LACTIPLANTIBACILLUS_PLANTARUM",
+   "name": "Lactiplantibacillus plantarum (Lactobacillus plantarum)",
+   "type": "PROBIOTIC",
+   "nutrientId": null,
+   "defaultUnit": "billion CFU",
+   "isControlled": false
+  },
+  {
+   "id": 1605,
+   "code": "LACTICASEIBACILLUS_PARACASEI",
+   "name": "Lacticaseibacillus paracasei (Lactobacillus paracasei)",
+   "type": "PROBIOTIC",
+   "nutrientId": null,
+   "defaultUnit": "billion CFU",
+   "isControlled": false
+  },
+  {
+   "id": 1606,
+   "code": "LACTICASEIBACILLUS_CASEI",
+   "name": "Lacticaseibacillus casei (Lactobacillus casei)",
+   "type": "PROBIOTIC",
+   "nutrientId": null,
+   "defaultUnit": "billion CFU",
+   "isControlled": false
+  },
+  {
+   "id": 1607,
+   "code": "LIMOSILACTOBACILLUS_REUTERI",
+   "name": "Limosilactobacillus reuteri (Lactobacillus reuteri)",
+   "type": "PROBIOTIC",
+   "nutrientId": null,
+   "defaultUnit": "billion CFU",
+   "isControlled": false
+  },
+  {
+   "id": 1608,
+   "code": "LIGILACTOBACILLUS_SALIVARIUS",
+   "name": "Ligilactobacillus salivarius (Lactobacillus salivarius)",
+   "type": "PROBIOTIC",
+   "nutrientId": null,
+   "defaultUnit": "billion CFU",
+   "isControlled": false
+  },
+  {
+   "id": 1609,
+   "code": "LIMOSILACTOBACILLUS_FERMENTUM",
+   "name": "Limosilactobacillus fermentum (Lactobacillus fermentum)",
+   "type": "PROBIOTIC",
+   "nutrientId": null,
+   "defaultUnit": "billion CFU",
+   "isControlled": false
+  },
+  {
+   "id": 1610,
+   "code": "LACTOCOCCUS_LACTIS",
+   "name": "Lactococcus lactis",
+   "type": "PROBIOTIC",
+   "nutrientId": null,
+   "defaultUnit": "billion CFU",
+   "isControlled": false
+  },
+  {
+   "id": 1611,
+   "code": "BIFIDOBACTERIUM_BIFIDUM",
+   "name": "Bifidobacterium bifidum",
+   "type": "PROBIOTIC",
+   "nutrientId": null,
+   "defaultUnit": "billion CFU",
+   "isControlled": false
+  },
+  {
+   "id": 1612,
+   "code": "BIFIDOBACTERIUM_LONGUM",
+   "name": "Bifidobacterium longum",
+   "type": "PROBIOTIC",
+   "nutrientId": null,
+   "defaultUnit": "billion CFU",
+   "isControlled": false
+  },
+  {
+   "id": 1613,
+   "code": "BIFIDOBACTERIUM_BREVE",
+   "name": "Bifidobacterium breve",
+   "type": "PROBIOTIC",
+   "nutrientId": null,
+   "defaultUnit": "billion CFU",
+   "isControlled": false
+  },
+  {
+   "id": 1614,
+   "code": "BIFIDOBACTERIUM_INFANTIS",
+   "name": "Bifidobacterium longum subsp. infantis",
+   "type": "PROBIOTIC",
+   "nutrientId": null,
+   "defaultUnit": "billion CFU",
+   "isControlled": false
+  },
+  {
+   "id": 1615,
+   "code": "BIFIDOBACTERIUM_LACTIS",
+   "name": "Bifidobacterium animalis subsp. lactis",
+   "type": "PROBIOTIC",
+   "nutrientId": null,
+   "defaultUnit": "billion CFU",
+   "isControlled": false
+  },
+  {
+   "id": 1616,
+   "code": "STREPTOCOCCUS_THERMOPHILUS",
+   "name": "Streptococcus thermophilus",
+   "type": "PROBIOTIC",
+   "nutrientId": null,
+   "defaultUnit": "billion CFU",
+   "isControlled": false
+  },
+  {
+   "id": 1617,
+   "code": "BACILLUS_COAGULANS",
+   "name": "Bacillus coagulans (Heyndrickxia coagulans)",
+   "type": "PROBIOTIC",
+   "nutrientId": null,
+   "defaultUnit": "billion CFU",
+   "isControlled": false
+  },
+  {
+   "id": 1618,
+   "code": "PROPIONIBACTERIUM_FREUDENREICHII",
+   "name": "Propionibacterium freudenreichii (P. shermanii)",
+   "type": "PROBIOTIC",
+   "nutrientId": null,
+   "defaultUnit": "billion CFU",
+   "isControlled": false
+  },
+  {
+   "id": 1020,
+   "code": "ANDROGRAPHIS",
+   "name": "Andrographis",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1021,
+   "code": "DONG_QUAI",
+   "name": "Dong quai (Angelica sinensis)",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1022,
+   "code": "ARONIA",
+   "name": "Aronia (chokeberry)",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1023,
+   "code": "BURDOCK",
+   "name": "Burdock",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1024,
+   "code": "CACAO",
+   "name": "Cacao / cocoa",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1025,
+   "code": "CAMU_CAMU",
+   "name": "Camu camu",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1026,
+   "code": "CATUABA",
+   "name": "Catuaba",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1027,
+   "code": "CHIA",
+   "name": "Chia seed",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "g",
+   "isControlled": false
+  },
+  {
+   "id": 1028,
+   "code": "CODONOPSIS",
+   "name": "Codonopsis",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1029,
+   "code": "DAMIANA",
+   "name": "Damiana",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1030,
+   "code": "FENNEL",
+   "name": "Fennel",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1031,
+   "code": "FO_TI",
+   "name": "Fo-ti (He shou wu)",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1032,
+   "code": "GUGGUL",
+   "name": "Guggul",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1033,
+   "code": "GOTU_KOLA",
+   "name": "Gotu kola (Centella asiatica)",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1034,
+   "code": "HAWTHORN",
+   "name": "Hawthorn",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1035,
+   "code": "HORSETAIL",
+   "name": "Horsetail",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1036,
+   "code": "MANGOSTEEN",
+   "name": "Mangosteen",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1037,
+   "code": "MAQUI",
+   "name": "Maqui berry",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1038,
+   "code": "MONK_FRUIT",
+   "name": "Monk fruit (luo han guo)",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1039,
+   "code": "MUIRA_PUAMA",
+   "name": "Muira puama",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1040,
+   "code": "NEEM",
+   "name": "Neem",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1041,
+   "code": "NONI",
+   "name": "Noni",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1042,
+   "code": "PEONY",
+   "name": "Peony",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1043,
+   "code": "PHELLODENDRON",
+   "name": "Phellodendron bark",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1044,
+   "code": "RED_CLOVER",
+   "name": "Red clover",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1045,
+   "code": "REHMANNIA",
+   "name": "Rehmannia",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1046,
+   "code": "ROSEMARY",
+   "name": "Rosemary",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1047,
+   "code": "SAGE",
+   "name": "Sage",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1048,
+   "code": "SEA_BUCKTHORN",
+   "name": "Sea buckthorn",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1049,
+   "code": "SKULLCAP",
+   "name": "Skullcap",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1050,
+   "code": "THYME",
+   "name": "Thyme",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1051,
+   "code": "UVA_URSI",
+   "name": "Uva ursi",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1052,
+   "code": "WILD_LETTUCE",
+   "name": "Wild lettuce",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1053,
+   "code": "YELLOW_DOCK",
+   "name": "Yellow dock",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1054,
+   "code": "CALIFORNIA_POPPY",
+   "name": "California poppy",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1055,
+   "code": "CLEAVERS",
+   "name": "Cleavers",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1056,
+   "code": "BUCHU",
+   "name": "Buchu",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1312,
+   "code": "FUCOIDAN",
+   "name": "Fucoidan",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1313,
+   "code": "FUCOXANTHIN",
+   "name": "Fucoxanthin",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1057,
+   "code": "KELP",
+   "name": "Kelp / brown seaweed",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1058,
+   "code": "DUNALIELLA",
+   "name": "Dunaliella (algae)",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1059,
+   "code": "EUGLENA",
+   "name": "Euglena",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1060,
+   "code": "AGARICUS",
+   "name": "Agaricus blazei (almond mushroom)",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1061,
+   "code": "PORIA",
+   "name": "Poria (Wolfiporia cocos)",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1062,
+   "code": "TREMELLA",
+   "name": "Tremella (snow fungus)",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1063,
+   "code": "PHELLINUS",
+   "name": "Phellinus linteus (meshima)",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 409,
+   "code": "BORAGE_OIL",
+   "name": "Borage oil",
+   "type": "LIPID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 410,
+   "code": "BLACK_CURRANT_SEED_OIL",
+   "name": "Black currant seed oil",
+   "type": "LIPID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 411,
+   "code": "FLAXSEED_OIL",
+   "name": "Flaxseed oil",
+   "type": "LIPID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 412,
+   "code": "COD_LIVER_OIL",
+   "name": "Cod liver oil",
+   "type": "LIPID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 413,
+   "code": "SEA_BUCKTHORN_OIL",
+   "name": "Sea buckthorn oil",
+   "type": "LIPID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 414,
+   "code": "SQUALENE",
+   "name": "Squalene",
+   "type": "LIPID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 415,
+   "code": "CERAMIDES",
+   "name": "Ceramides",
+   "type": "LIPID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 416,
+   "code": "SPHINGOMYELIN",
+   "name": "Sphingomyelin",
+   "type": "LIPID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 417,
+   "code": "PHOSPHATIDYLINOSITOL",
+   "name": "Phosphatidylinositol",
+   "type": "LIPID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 418,
+   "code": "PHOSPHATIDYLETHANOLAMINE",
+   "name": "Phosphatidylethanolamine",
+   "type": "LIPID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 419,
+   "code": "PHOSPHATIDIC_ACID",
+   "name": "Phosphatidic acid",
+   "type": "LIPID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 420,
+   "code": "DPA",
+   "name": "DPA (docosapentaenoic acid, omega-3)",
+   "type": "LIPID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 528,
+   "code": "L_ALANINE",
+   "name": "L-Alanine",
+   "type": "AMINO_ACID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 529,
+   "code": "L_ASPARAGINE",
+   "name": "L-Asparagine",
+   "type": "AMINO_ACID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 530,
+   "code": "L_ASPARTIC_ACID",
+   "name": "L-Aspartic acid",
+   "type": "AMINO_ACID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 531,
+   "code": "D_ASPARTIC_ACID",
+   "name": "D-Aspartic acid",
+   "type": "AMINO_ACID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 532,
+   "code": "L_CYSTEINE",
+   "name": "L-Cysteine",
+   "type": "AMINO_ACID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 533,
+   "code": "L_GLUTAMIC_ACID",
+   "name": "Glutamic acid",
+   "type": "AMINO_ACID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 534,
+   "code": "L_PHENYLALANINE",
+   "name": "L-Phenylalanine",
+   "type": "AMINO_ACID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 535,
+   "code": "L_PROLINE",
+   "name": "L-Proline",
+   "type": "AMINO_ACID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 536,
+   "code": "L_SERINE",
+   "name": "L-Serine",
+   "type": "AMINO_ACID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 537,
+   "code": "L_THREONINE",
+   "name": "L-Threonine",
+   "type": "AMINO_ACID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 538,
+   "code": "HYDROXYPROLINE",
+   "name": "Hydroxyproline",
+   "type": "AMINO_ACID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 539,
+   "code": "CARNOSINE",
+   "name": "Carnosine",
+   "type": "AMINO_ACID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 540,
+   "code": "ERGOTHIONEINE",
+   "name": "Ergothioneine",
+   "type": "AMINO_ACID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 541,
+   "code": "SARCOSINE",
+   "name": "Sarcosine",
+   "type": "AMINO_ACID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 542,
+   "code": "DMAE",
+   "name": "DMAE (deanol)",
+   "type": "AMINO_ACID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 543,
+   "code": "PROPIONYL_L_CARNITINE",
+   "name": "Propionyl-L-carnitine",
+   "type": "AMINO_ACID",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1314,
+   "code": "ZINC_CARNOSINE",
+   "name": "Zinc-L-carnosine (PepZin GI)",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1315,
+   "code": "ATP",
+   "name": "ATP (adenosine triphosphate, disodium)",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1316,
+   "code": "NITROSIGINE",
+   "name": "Nitrosigine (arginine silicate inositol complex)",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1317,
+   "code": "THEACRINE",
+   "name": "Theacrine (TeaCrine)",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1318,
+   "code": "METHYLLIBERINE",
+   "name": "Methylliberine (Dynamine)",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1319,
+   "code": "PARAXANTHINE",
+   "name": "Paraxanthine (Enfinity)",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1320,
+   "code": "THEOBROMINE",
+   "name": "Theobromine",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1321,
+   "code": "HIGENAMINE",
+   "name": "Higenamine",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1322,
+   "code": "HORDENINE",
+   "name": "Hordenine",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1323,
+   "code": "OCTOPAMINE",
+   "name": "Octopamine",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1324,
+   "code": "PEA",
+   "name": "Phenylethylamine (PEA)",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1325,
+   "code": "RAUWOLSCINE",
+   "name": "Rauwolscine (alpha-yohimbine)",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1326,
+   "code": "VINPOCETINE",
+   "name": "Vinpocetine",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1327,
+   "code": "PICAMILON",
+   "name": "Picamilon",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1328,
+   "code": "ECDYSTERONE",
+   "name": "Ecdysterone (20-hydroxyecdysone)",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1329,
+   "code": "TURKESTERONE",
+   "name": "Turkesterone",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1330,
+   "code": "LAXOGENIN",
+   "name": "5-alpha-hydroxy laxogenin",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1331,
+   "code": "PTEROSTILBENE",
+   "name": "Pterostilbene",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1332,
+   "code": "FISETIN",
+   "name": "Fisetin",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1333,
+   "code": "HESPERIDIN",
+   "name": "Hesperidin",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1334,
+   "code": "RUTIN",
+   "name": "Rutin",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1335,
+   "code": "INDOLE_3_CARBINOL",
+   "name": "Indole-3-carbinol",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1336,
+   "code": "RASPBERRY_KETONE",
+   "name": "Raspberry ketone",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1337,
+   "code": "HONOKIOL",
+   "name": "Honokiol",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1338,
+   "code": "D_RIBOSE",
+   "name": "D-Ribose",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "g",
+   "isControlled": false
+  },
+  {
+   "id": 1339,
+   "code": "D_MANNOSE",
+   "name": "D-Mannose",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "g",
+   "isControlled": false
+  },
+  {
+   "id": 1340,
+   "code": "INULIN",
+   "name": "Inulin",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "g",
+   "isControlled": false
+  },
+  {
+   "id": 1341,
+   "code": "PECTIN",
+   "name": "Pectin",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "g",
+   "isControlled": false
+  },
+  {
+   "id": 1342,
+   "code": "GOS",
+   "name": "Galacto-oligosaccharides (GOS)",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "g",
+   "isControlled": false
+  },
+  {
+   "id": 1343,
+   "code": "XOS",
+   "name": "Xylo-oligosaccharides (XOS)",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "g",
+   "isControlled": false
+  },
+  {
+   "id": 1344,
+   "code": "RESISTANT_STARCH",
+   "name": "Resistant starch",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "g",
+   "isControlled": false
+  },
+  {
+   "id": 1345,
+   "code": "BUTYRATE",
+   "name": "Butyrate (sodium/calcium)",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1346,
+   "code": "PROPOLIS",
+   "name": "Propolis",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1347,
+   "code": "ROYAL_JELLY",
+   "name": "Royal jelly",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1348,
+   "code": "BEE_POLLEN",
+   "name": "Bee pollen",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1349,
+   "code": "OX_BILE",
+   "name": "Ox bile",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1350,
+   "code": "LACTOFERRIN",
+   "name": "Lactoferrin",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 220,
+   "code": "SULFUR",
+   "name": "Sulfur",
+   "type": "MINERAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1351,
+   "code": "SOY_PROTEIN",
+   "name": "Soy protein",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "g",
+   "isControlled": false
+  },
+  {
+   "id": 1352,
+   "code": "RICE_PROTEIN",
+   "name": "Rice protein",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "g",
+   "isControlled": false
+  },
+  {
+   "id": 1353,
+   "code": "EGG_PROTEIN",
+   "name": "Egg protein",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "g",
+   "isControlled": false
+  },
+  {
+   "id": 1354,
+   "code": "HEMP_PROTEIN",
+   "name": "Hemp protein",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "g",
+   "isControlled": false
+  },
+  {
+   "id": 16,
+   "code": "TOCOTRIENOLS",
+   "name": "Tocotrienols",
+   "type": "VITAMIN",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 17,
+   "code": "GAMMA_TOCOPHEROL",
+   "name": "Gamma/delta/beta tocopherols",
+   "type": "VITAMIN",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1355,
+   "code": "LACTASE",
+   "name": "Lactase",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1356,
+   "code": "ALPHA_GALACTOSIDASE",
+   "name": "Alpha-galactosidase",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1357,
+   "code": "PAPAIN",
+   "name": "Papain",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1358,
+   "code": "PEPSIN",
+   "name": "Pepsin",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1359,
+   "code": "PHYTASE",
+   "name": "Phytase",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1360,
+   "code": "GLUCOAMYLASE",
+   "name": "Glucoamylase",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1361,
+   "code": "HEMICELLULASE",
+   "name": "Hemicellulase",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1362,
+   "code": "SUPEROXIDE_DISMUTASE",
+   "name": "Superoxide dismutase (SOD)",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1363,
+   "code": "DPP_IV",
+   "name": "DPP-IV (dipeptidyl peptidase IV)",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1619,
+   "code": "SACCHAROMYCES_BOULARDII",
+   "name": "Saccharomyces boulardii",
+   "type": "PROBIOTIC",
+   "nutrientId": null,
+   "defaultUnit": "billion CFU",
+   "isControlled": false
+  },
+  {
+   "id": 1620,
+   "code": "BACILLUS_SUBTILIS",
+   "name": "Bacillus subtilis",
+   "type": "PROBIOTIC",
+   "nutrientId": null,
+   "defaultUnit": "billion CFU",
+   "isControlled": false
+  },
+  {
+   "id": 1621,
+   "code": "BACILLUS_CLAUSII",
+   "name": "Bacillus clausii",
+   "type": "PROBIOTIC",
+   "nutrientId": null,
+   "defaultUnit": "billion CFU",
+   "isControlled": false
+  },
+  {
+   "id": 1622,
+   "code": "LACTOBACILLUS_BULGARICUS",
+   "name": "Lactobacillus delbrueckii subsp. bulgaricus",
+   "type": "PROBIOTIC",
+   "nutrientId": null,
+   "defaultUnit": "billion CFU",
+   "isControlled": false
+  },
+  {
+   "id": 1623,
+   "code": "LACTOBACILLUS_CRISPATUS",
+   "name": "Lactobacillus crispatus",
+   "type": "PROBIOTIC",
+   "nutrientId": null,
+   "defaultUnit": "billion CFU",
+   "isControlled": false
+  },
+  {
+   "id": 1624,
+   "code": "LACTOBACILLUS_JOHNSONII",
+   "name": "Lactobacillus johnsonii",
+   "type": "PROBIOTIC",
+   "nutrientId": null,
+   "defaultUnit": "billion CFU",
+   "isControlled": false
+  },
+  {
+   "id": 1625,
+   "code": "LEVILACTOBACILLUS_BREVIS",
+   "name": "Levilactobacillus brevis (Lactobacillus brevis)",
+   "type": "PROBIOTIC",
+   "nutrientId": null,
+   "defaultUnit": "billion CFU",
+   "isControlled": false
+  },
+  {
+   "id": 544,
+   "code": "CITRULLINE_MALATE",
+   "name": "Citrulline malate",
+   "type": "AMINO_ACID",
+   "nutrientId": null,
+   "defaultUnit": "g",
+   "isControlled": false
+  },
+  {
+   "id": 1064,
+   "code": "CURCUMINOIDS",
+   "name": "Curcuminoids",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 18,
+   "code": "BENFOTIAMINE",
+   "name": "Benfotiamine",
+   "type": "VITAMIN",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1364,
+   "code": "CHLOROPHYLLIN",
+   "name": "Chlorophyllin",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1065,
+   "code": "BROCCOLI_SPROUT",
+   "name": "Broccoli sprout extract",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1365,
+   "code": "GLUCORAPHANIN",
+   "name": "Glucoraphanin",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1366,
+   "code": "FULVIC_ACID",
+   "name": "Fulvic acid",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1367,
+   "code": "HUMIC_ACID",
+   "name": "Humic acid",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1368,
+   "code": "FULVIC_HUMIC",
+   "name": "Fulvic and humic acids",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 221,
+   "code": "MONOPOTASSIUM_PHOSPHATE",
+   "name": "Monopotassium phosphate",
+   "type": "MINERAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 222,
+   "code": "SODIUM_BICARBONATE",
+   "name": "Sodium bicarbonate",
+   "type": "MINERAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 223,
+   "code": "SALT",
+   "name": "Salt (sodium chloride)",
+   "type": "MINERAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1066,
+   "code": "GREEN_TEA_EXTRACT",
+   "name": "Green tea extract",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false,
+   "mechanisms": [
+    "HEPATOTOXIC"
+   ]
+  },
+  {
+   "id": 1369,
+   "code": "GPCGOLD",
+   "name": "GPCgold",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1370,
+   "code": "ALPHASIZE",
+   "name": "AlphaSize",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1371,
+   "code": "LUTEMAX",
+   "name": "Lutemax",
+   "type": "OTHER",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
+  },
+  {
+   "id": 1067,
+   "code": "BAIKAL_SKULLCAP",
+   "name": "Baikal skullcap",
+   "type": "HERBAL",
+   "nutrientId": null,
+   "defaultUnit": "mg",
+   "isControlled": false
   }
  ],
  "aliases": [
@@ -2667,7 +4488,7 @@
   {
    "alias": "benfotiamine",
    "kind": "COMMON",
-   "substanceId": 6
+   "substanceId": 18
   },
   {
    "alias": "thiamin (b1)",
@@ -2927,7 +4748,7 @@
   {
    "alias": "salt",
    "kind": "COMMON",
-   "substanceId": 200
+   "substanceId": 223
   },
   {
    "alias": "sodium",
@@ -2937,7 +4758,7 @@
   {
    "alias": "sodium chloride",
    "kind": "COMMON",
-   "substanceId": 200
+   "substanceId": 223
   },
   {
    "alias": "sodium",
@@ -3472,7 +5293,7 @@
   {
    "alias": "citrulline malate",
    "kind": "COMMON",
-   "substanceId": 502
+   "substanceId": 544
   },
   {
    "alias": "l-citrulline",
@@ -3937,7 +5758,7 @@
   {
    "alias": "curcuma longa",
    "kind": "COMMON",
-   "substanceId": 600
+   "substanceId": 1000
   },
   {
    "alias": "curcumin (turmeric)",
@@ -3947,12 +5768,12 @@
   {
    "alias": "turmeric",
    "kind": "COMMON",
-   "substanceId": 600
+   "substanceId": 1000
   },
   {
    "alias": "turmeric",
    "kind": "INGREDIENT_GROUP",
-   "substanceId": 600
+   "substanceId": 1000
   },
   {
    "alias": "ashwagandha",
@@ -4305,7 +6126,7 @@
    "kind": "INGREDIENT_GROUP"
   },
   {
-   "substanceId": 621,
+   "substanceId": 1066,
    "alias": "camellia sinensis",
    "kind": "COMMON"
   },
@@ -4320,12 +6141,12 @@
    "kind": "COMMON"
   },
   {
-   "substanceId": 621,
+   "substanceId": 1066,
    "alias": "green tea extract",
    "kind": "COMMON"
   },
   {
-   "substanceId": 621,
+   "substanceId": 1066,
    "alias": "green tea extract",
    "kind": "INGREDIENT_GROUP"
   },
@@ -4600,7 +6421,7 @@
    "kind": "INGREDIENT_GROUP"
   },
   {
-   "substanceId": 637,
+   "substanceId": 1366,
    "alias": "fulvic acid",
    "kind": "COMMON"
   },
@@ -6185,7 +8006,7 @@
    "kind": "COMMON"
   },
   {
-   "substanceId": 958,
+   "substanceId": 1371,
    "alias": "lutemax",
    "kind": "COMMON"
   },
@@ -6535,12 +8356,12 @@
    "kind": "INGREDIENT_GROUP"
   },
   {
-   "substanceId": 979,
+   "substanceId": 1065,
    "alias": "broccoli sprout extract",
    "kind": "COMMON"
   },
   {
-   "substanceId": 979,
+   "substanceId": 1365,
    "alias": "glucoraphanin",
    "kind": "COMMON"
   },
@@ -6650,7 +8471,7 @@
    "kind": "COMMON"
   },
   {
-   "substanceId": 986,
+   "substanceId": 1364,
    "alias": "chlorophyllin",
    "kind": "COMMON"
   },
@@ -7033,6 +8854,4121 @@
    "alias": "reconstitution solution",
    "kind": "COMMON",
    "substanceId": 751
+  },
+  {
+   "alias": "turmeric root",
+   "kind": "COMMON",
+   "substanceId": 1000
+  },
+  {
+   "alias": "turmeric root powder",
+   "kind": "COMMON",
+   "substanceId": 1000
+  },
+  {
+   "alias": "turmeric rhizome",
+   "kind": "COMMON",
+   "substanceId": 1000
+  },
+  {
+   "alias": "curcuma longa root",
+   "kind": "COMMON",
+   "substanceId": 1000
+  },
+  {
+   "alias": "senactiv",
+   "kind": "COMMON",
+   "substanceId": 1001
+  },
+  {
+   "alias": "actigin",
+   "kind": "COMMON",
+   "substanceId": 1001
+  },
+  {
+   "alias": "senactiv (panax notoginseng (root), rosa roxburghii (fruit))",
+   "kind": "COMMON",
+   "substanceId": 1001
+  },
+  {
+   "alias": "actigin (panax notoginseng (root), rosa roxburghii (fruit))",
+   "kind": "COMMON",
+   "substanceId": 1001
+  },
+  {
+   "alias": "astragin",
+   "kind": "COMMON",
+   "substanceId": 1002
+  },
+  {
+   "alias": "astragin (astragalus membranaceus (root), panax notoginseng (root))",
+   "kind": "COMMON",
+   "substanceId": 1002
+  },
+  {
+   "alias": "panax notoginseng",
+   "kind": "COMMON",
+   "substanceId": 1003
+  },
+  {
+   "alias": "panax notoginseng root",
+   "kind": "COMMON",
+   "substanceId": 1003
+  },
+  {
+   "alias": "notoginseng",
+   "kind": "COMMON",
+   "substanceId": 1003
+  },
+  {
+   "alias": "san qi",
+   "kind": "COMMON",
+   "substanceId": 1003
+  },
+  {
+   "alias": "tian qi",
+   "kind": "COMMON",
+   "substanceId": 1003
+  },
+  {
+   "alias": "san-qi ginseng",
+   "kind": "COMMON",
+   "substanceId": 1003
+  },
+  {
+   "alias": "rosa roxburghii",
+   "kind": "COMMON",
+   "substanceId": 1004
+  },
+  {
+   "alias": "rosa roxburghii fruit",
+   "kind": "COMMON",
+   "substanceId": 1004
+  },
+  {
+   "alias": "rosa roburghii",
+   "kind": "COMMON",
+   "substanceId": 1004
+  },
+  {
+   "alias": "rosa roxaburhii",
+   "kind": "COMMON",
+   "substanceId": 1004
+  },
+  {
+   "alias": "chestnut rose",
+   "kind": "COMMON",
+   "substanceId": 1004
+  },
+  {
+   "alias": "cili",
+   "kind": "COMMON",
+   "substanceId": 1004
+  },
+  {
+   "alias": "eleuthero",
+   "kind": "COMMON",
+   "substanceId": 1005
+  },
+  {
+   "alias": "eleuthero root",
+   "kind": "COMMON",
+   "substanceId": 1005
+  },
+  {
+   "alias": "eleuthero extract",
+   "kind": "COMMON",
+   "substanceId": 1005
+  },
+  {
+   "alias": "siberian ginseng",
+   "kind": "COMMON",
+   "substanceId": 1005
+  },
+  {
+   "alias": "acanthopanax senticosus",
+   "kind": "COMMON",
+   "substanceId": 1005
+  },
+  {
+   "alias": "suma",
+   "kind": "COMMON",
+   "substanceId": 1006
+  },
+  {
+   "alias": "suma root",
+   "kind": "COMMON",
+   "substanceId": 1006
+  },
+  {
+   "alias": "suma root powder",
+   "kind": "COMMON",
+   "substanceId": 1006
+  },
+  {
+   "alias": "suma (pfaffia paniculata) root powder",
+   "kind": "COMMON",
+   "substanceId": 1006
+  },
+  {
+   "alias": "pfaffia paniculata",
+   "kind": "COMMON",
+   "substanceId": 1006
+  },
+  {
+   "alias": "pfaffia",
+   "kind": "COMMON",
+   "substanceId": 1006
+  },
+  {
+   "alias": "hebanthe eriantha",
+   "kind": "COMMON",
+   "substanceId": 1006
+  },
+  {
+   "alias": "brazilian ginseng",
+   "kind": "COMMON",
+   "substanceId": 1006
+  },
+  {
+   "alias": "dendrobium",
+   "kind": "COMMON",
+   "substanceId": 1007
+  },
+  {
+   "alias": "dendrobium extract",
+   "kind": "COMMON",
+   "substanceId": 1007
+  },
+  {
+   "alias": "dendrobium nobile",
+   "kind": "COMMON",
+   "substanceId": 1007
+  },
+  {
+   "alias": "dendrobium (10:1) extract",
+   "kind": "COMMON",
+   "substanceId": 1007
+  },
+  {
+   "alias": "dendrobium 4:1",
+   "kind": "COMMON",
+   "substanceId": 1007
+  },
+  {
+   "alias": "dendrobium 4:!",
+   "kind": "COMMON",
+   "substanceId": 1007
+  },
+  {
+   "alias": "dendrobium (10:1) extract (dendrobium nobile (stem))",
+   "kind": "COMMON",
+   "substanceId": 1007
+  },
+  {
+   "alias": "cissus quadrangularis",
+   "kind": "COMMON",
+   "substanceId": 1008
+  },
+  {
+   "alias": "cissus quandrangularis",
+   "kind": "COMMON",
+   "substanceId": 1008
+  },
+  {
+   "alias": "cissus",
+   "kind": "COMMON",
+   "substanceId": 1008
+  },
+  {
+   "alias": "cissus quandrangularis 2% 3-ketosteroids std. extract",
+   "kind": "COMMON",
+   "substanceId": 1008
+  },
+  {
+   "alias": "cissus quadrangularis 2% 3-ketosteroids std. extract",
+   "kind": "COMMON",
+   "substanceId": 1008
+  },
+  {
+   "alias": "veldt grape",
+   "kind": "COMMON",
+   "substanceId": 1008
+  },
+  {
+   "alias": "maitake",
+   "kind": "COMMON",
+   "substanceId": 1009
+  },
+  {
+   "alias": "maitake mushroom",
+   "kind": "COMMON",
+   "substanceId": 1009
+  },
+  {
+   "alias": "maitake fruiting body extract",
+   "kind": "COMMON",
+   "substanceId": 1009
+  },
+  {
+   "alias": "grifola frondosa",
+   "kind": "COMMON",
+   "substanceId": 1009
+  },
+  {
+   "alias": "shiitake",
+   "kind": "COMMON",
+   "substanceId": 1010
+  },
+  {
+   "alias": "shiitake mushroom",
+   "kind": "COMMON",
+   "substanceId": 1010
+  },
+  {
+   "alias": "shiitake fruiting body extract",
+   "kind": "COMMON",
+   "substanceId": 1010
+  },
+  {
+   "alias": "lentinula edodes",
+   "kind": "COMMON",
+   "substanceId": 1010
+  },
+  {
+   "alias": "lentinus edodes",
+   "kind": "COMMON",
+   "substanceId": 1010
+  },
+  {
+   "alias": "amylase",
+   "kind": "COMMON",
+   "substanceId": 1300
+  },
+  {
+   "alias": "alpha-amylase",
+   "kind": "COMMON",
+   "substanceId": 1300
+  },
+  {
+   "alias": "lipase",
+   "kind": "COMMON",
+   "substanceId": 1301
+  },
+  {
+   "alias": "protease",
+   "kind": "COMMON",
+   "substanceId": 1302
+  },
+  {
+   "alias": "protease 4.5",
+   "kind": "COMMON",
+   "substanceId": 1302
+  },
+  {
+   "alias": "protease 6",
+   "kind": "COMMON",
+   "substanceId": 1302
+  },
+  {
+   "alias": "proteolytic enzymes",
+   "kind": "COMMON",
+   "substanceId": 1302
+  },
+  {
+   "alias": "acid protease",
+   "kind": "COMMON",
+   "substanceId": 1302
+  },
+  {
+   "alias": "cellulase",
+   "kind": "COMMON",
+   "substanceId": 1303
+  },
+  {
+   "alias": "invertase",
+   "kind": "COMMON",
+   "substanceId": 1304
+  },
+  {
+   "alias": "sucrase",
+   "kind": "COMMON",
+   "substanceId": 1304
+  },
+  {
+   "alias": "beta-cryptoxanthin",
+   "kind": "COMMON",
+   "substanceId": 1305
+  },
+  {
+   "alias": "cryptoxanthin",
+   "kind": "COMMON",
+   "substanceId": 1305
+  },
+  {
+   "alias": "piperine",
+   "kind": "COMMON",
+   "substanceId": 1306
+  },
+  {
+   "alias": "bioperine",
+   "kind": "COMMON",
+   "substanceId": 1306
+  },
+  {
+   "alias": "1-piperoylpiperidine",
+   "kind": "COMMON",
+   "substanceId": 1306
+  },
+  {
+   "alias": "black pepper",
+   "kind": "COMMON",
+   "substanceId": 1011
+  },
+  {
+   "alias": "black pepper fruit",
+   "kind": "COMMON",
+   "substanceId": 1011
+  },
+  {
+   "alias": "black pepper fruit extract",
+   "kind": "COMMON",
+   "substanceId": 1011
+  },
+  {
+   "alias": "black pepper extract",
+   "kind": "COMMON",
+   "substanceId": 1011
+  },
+  {
+   "alias": "piper nigrum",
+   "kind": "COMMON",
+   "substanceId": 1011
+  },
+  {
+   "alias": "fos",
+   "kind": "COMMON",
+   "substanceId": 1307
+  },
+  {
+   "alias": "fructo-oligosaccharides",
+   "kind": "COMMON",
+   "substanceId": 1307
+  },
+  {
+   "alias": "fructooligosaccharides (fos)",
+   "kind": "COMMON",
+   "substanceId": 1307
+  },
+  {
+   "alias": "arabinogalactan",
+   "kind": "COMMON",
+   "substanceId": 1308
+  },
+  {
+   "alias": "arabinogalactans",
+   "kind": "COMMON",
+   "substanceId": 1308
+  },
+  {
+   "alias": "larch arabinogalactan",
+   "kind": "COMMON",
+   "substanceId": 1308
+  },
+  {
+   "alias": "larch arabinogalactans extract",
+   "kind": "COMMON",
+   "substanceId": 1308
+  },
+  {
+   "alias": "larch arabinogalactan extract",
+   "kind": "COMMON",
+   "substanceId": 1308
+  },
+  {
+   "alias": "acacia fiber",
+   "kind": "COMMON",
+   "substanceId": 1309
+  },
+  {
+   "alias": "acacia gum fiber",
+   "kind": "COMMON",
+   "substanceId": 1309
+  },
+  {
+   "alias": "acacia fibre",
+   "kind": "COMMON",
+   "substanceId": 1309
+  },
+  {
+   "alias": "acacia gum",
+   "kind": "COMMON",
+   "substanceId": 1309
+  },
+  {
+   "alias": "gum arabic",
+   "kind": "COMMON",
+   "substanceId": 1309
+  },
+  {
+   "alias": "gamma butyrobetaine ethyl ester hcl",
+   "kind": "COMMON",
+   "substanceId": 1310
+  },
+  {
+   "alias": "gamma-butyrobetaine ethyl ester",
+   "kind": "COMMON",
+   "substanceId": 1310
+  },
+  {
+   "alias": "gbb ethyl ester",
+   "kind": "COMMON",
+   "substanceId": 1310
+  },
+  {
+   "alias": "progbb",
+   "kind": "COMMON",
+   "substanceId": 1310
+  },
+  {
+   "alias": "policosanol",
+   "kind": "COMMON",
+   "substanceId": 1311
+  },
+  {
+   "alias": "policosanol extract",
+   "kind": "COMMON",
+   "substanceId": 1311
+  },
+  {
+   "alias": "sugarcane policosanol",
+   "kind": "COMMON",
+   "substanceId": 1311
+  },
+  {
+   "alias": "biocosanol",
+   "kind": "COMMON",
+   "substanceId": 1311
+  },
+  {
+   "alias": "synephrine",
+   "kind": "COMMON",
+   "substanceId": 1012
+  },
+  {
+   "alias": "p-synephrine",
+   "kind": "COMMON",
+   "substanceId": 1012
+  },
+  {
+   "alias": "synephrine hcl",
+   "kind": "COMMON",
+   "substanceId": 1012
+  },
+  {
+   "alias": "synephrine hydrochloride",
+   "kind": "COMMON",
+   "substanceId": 1012
+  },
+  {
+   "alias": "pomegranate",
+   "kind": "COMMON",
+   "substanceId": 1013
+  },
+  {
+   "alias": "pomegranate fruit powder",
+   "kind": "COMMON",
+   "substanceId": 1013
+  },
+  {
+   "alias": "pomegranate extract",
+   "kind": "COMMON",
+   "substanceId": 1013
+  },
+  {
+   "alias": "punica granatum",
+   "kind": "COMMON",
+   "substanceId": 1013
+  },
+  {
+   "alias": "acerola",
+   "kind": "COMMON",
+   "substanceId": 1014
+  },
+  {
+   "alias": "acerola fruit juice pdr",
+   "kind": "COMMON",
+   "substanceId": 1014
+  },
+  {
+   "alias": "acerola fruit juice powder",
+   "kind": "COMMON",
+   "substanceId": 1014
+  },
+  {
+   "alias": "acerola berry",
+   "kind": "COMMON",
+   "substanceId": 1014
+  },
+  {
+   "alias": "acerola extract",
+   "kind": "COMMON",
+   "substanceId": 1014
+  },
+  {
+   "alias": "amla",
+   "kind": "COMMON",
+   "substanceId": 1015
+  },
+  {
+   "alias": "amla whole fruit powder",
+   "kind": "COMMON",
+   "substanceId": 1015
+  },
+  {
+   "alias": "amla fruit powder",
+   "kind": "COMMON",
+   "substanceId": 1015
+  },
+  {
+   "alias": "indian gooseberry",
+   "kind": "COMMON",
+   "substanceId": 1015
+  },
+  {
+   "alias": "amalaki",
+   "kind": "COMMON",
+   "substanceId": 1015
+  },
+  {
+   "alias": "phyllanthus emblica",
+   "kind": "COMMON",
+   "substanceId": 1015
+  },
+  {
+   "alias": "goji",
+   "kind": "COMMON",
+   "substanceId": 1016
+  },
+  {
+   "alias": "goji berry",
+   "kind": "COMMON",
+   "substanceId": 1016
+  },
+  {
+   "alias": "goji berry juice powder",
+   "kind": "COMMON",
+   "substanceId": 1016
+  },
+  {
+   "alias": "goji berry extract",
+   "kind": "COMMON",
+   "substanceId": 1016
+  },
+  {
+   "alias": "lycium barbarum",
+   "kind": "COMMON",
+   "substanceId": 1016
+  },
+  {
+   "alias": "wolfberry",
+   "kind": "COMMON",
+   "substanceId": 1016
+  },
+  {
+   "alias": "acai",
+   "kind": "COMMON",
+   "substanceId": 1017
+  },
+  {
+   "alias": "acai fruit powder",
+   "kind": "COMMON",
+   "substanceId": 1017
+  },
+  {
+   "alias": "acai berry",
+   "kind": "COMMON",
+   "substanceId": 1017
+  },
+  {
+   "alias": "euterpe oleracea",
+   "kind": "COMMON",
+   "substanceId": 1017
+  },
+  {
+   "alias": "flaxseed",
+   "kind": "COMMON",
+   "substanceId": 1018
+  },
+  {
+   "alias": "flaxseed powder",
+   "kind": "COMMON",
+   "substanceId": 1018
+  },
+  {
+   "alias": "ground flaxseed",
+   "kind": "COMMON",
+   "substanceId": 1018
+  },
+  {
+   "alias": "flax",
+   "kind": "COMMON",
+   "substanceId": 1018
+  },
+  {
+   "alias": "linum usitatissimum",
+   "kind": "COMMON",
+   "substanceId": 1018
+  },
+  {
+   "alias": "cayenne",
+   "kind": "COMMON",
+   "substanceId": 1019
+  },
+  {
+   "alias": "cayenne pepper",
+   "kind": "COMMON",
+   "substanceId": 1019
+  },
+  {
+   "alias": "cayenne pepper powder",
+   "kind": "COMMON",
+   "substanceId": 1019
+  },
+  {
+   "alias": "cayenne fruit extract",
+   "kind": "COMMON",
+   "substanceId": 1019
+  },
+  {
+   "alias": "lactobacillus acidophilus",
+   "kind": "COMMON",
+   "substanceId": 1600
+  },
+  {
+   "alias": "l. acidophilus",
+   "kind": "COMMON",
+   "substanceId": 1600
+  },
+  {
+   "alias": "acidophilus",
+   "kind": "COMMON",
+   "substanceId": 1600
+  },
+  {
+   "alias": "lactobacillus acidophilus ha-122",
+   "kind": "COMMON",
+   "substanceId": 1600
+  },
+  {
+   "alias": "lactobacillus helveticus",
+   "kind": "COMMON",
+   "substanceId": 1601
+  },
+  {
+   "alias": "l. helveticus",
+   "kind": "COMMON",
+   "substanceId": 1601
+  },
+  {
+   "alias": "lactobacillus helveticus ha-128",
+   "kind": "COMMON",
+   "substanceId": 1601
+  },
+  {
+   "alias": "lactobacillus gasseri",
+   "kind": "COMMON",
+   "substanceId": 1602
+  },
+  {
+   "alias": "l. gasseri",
+   "kind": "COMMON",
+   "substanceId": 1602
+  },
+  {
+   "alias": "lacticaseibacillus rhamnosus",
+   "kind": "COMMON",
+   "substanceId": 1603
+  },
+  {
+   "alias": "lactobacillus rhamnosus",
+   "kind": "COMMON",
+   "substanceId": 1603
+  },
+  {
+   "alias": "l. rhamnosus",
+   "kind": "COMMON",
+   "substanceId": 1603
+  },
+  {
+   "alias": "lactobacillus rhamnosus ha-111",
+   "kind": "COMMON",
+   "substanceId": 1603
+  },
+  {
+   "alias": "lactobacillus rhamnosus b ha-114",
+   "kind": "COMMON",
+   "substanceId": 1603
+  },
+  {
+   "alias": "lactiplantibacillus plantarum",
+   "kind": "COMMON",
+   "substanceId": 1604
+  },
+  {
+   "alias": "lactobacillus plantarum",
+   "kind": "COMMON",
+   "substanceId": 1604
+  },
+  {
+   "alias": "l. plantarum",
+   "kind": "COMMON",
+   "substanceId": 1604
+  },
+  {
+   "alias": "lactobacillus plantarum ha-119",
+   "kind": "COMMON",
+   "substanceId": 1604
+  },
+  {
+   "alias": "lacticaseibacillus paracasei",
+   "kind": "COMMON",
+   "substanceId": 1605
+  },
+  {
+   "alias": "lactobacillus paracasei",
+   "kind": "COMMON",
+   "substanceId": 1605
+  },
+  {
+   "alias": "l. paracasei",
+   "kind": "COMMON",
+   "substanceId": 1605
+  },
+  {
+   "alias": "lactobacillus paracasei ha-108",
+   "kind": "COMMON",
+   "substanceId": 1605
+  },
+  {
+   "alias": "lacticaseibacillus casei",
+   "kind": "COMMON",
+   "substanceId": 1606
+  },
+  {
+   "alias": "lactobacillus casei",
+   "kind": "COMMON",
+   "substanceId": 1606
+  },
+  {
+   "alias": "l. casei",
+   "kind": "COMMON",
+   "substanceId": 1606
+  },
+  {
+   "alias": "limosilactobacillus reuteri",
+   "kind": "COMMON",
+   "substanceId": 1607
+  },
+  {
+   "alias": "lactobacillus reuteri",
+   "kind": "COMMON",
+   "substanceId": 1607
+  },
+  {
+   "alias": "l. reuteri",
+   "kind": "COMMON",
+   "substanceId": 1607
+  },
+  {
+   "alias": "ligilactobacillus salivarius",
+   "kind": "COMMON",
+   "substanceId": 1608
+  },
+  {
+   "alias": "lactobacillus salivarius",
+   "kind": "COMMON",
+   "substanceId": 1608
+  },
+  {
+   "alias": "l. salivarius",
+   "kind": "COMMON",
+   "substanceId": 1608
+  },
+  {
+   "alias": "limosilactobacillus fermentum",
+   "kind": "COMMON",
+   "substanceId": 1609
+  },
+  {
+   "alias": "lactobacillus fermentum",
+   "kind": "COMMON",
+   "substanceId": 1609
+  },
+  {
+   "alias": "l. fermentum",
+   "kind": "COMMON",
+   "substanceId": 1609
+  },
+  {
+   "alias": "lactococcus lactis",
+   "kind": "COMMON",
+   "substanceId": 1610
+  },
+  {
+   "alias": "lactobacillus lactis",
+   "kind": "COMMON",
+   "substanceId": 1610
+  },
+  {
+   "alias": "lactobacillus lactis ha-136",
+   "kind": "COMMON",
+   "substanceId": 1610
+  },
+  {
+   "alias": "streptococcus lactis",
+   "kind": "COMMON",
+   "substanceId": 1610
+  },
+  {
+   "alias": "bifidobacterium bifidum",
+   "kind": "COMMON",
+   "substanceId": 1611
+  },
+  {
+   "alias": "b. bifidum",
+   "kind": "COMMON",
+   "substanceId": 1611
+  },
+  {
+   "alias": "bifidobacterium bifidum ha-132",
+   "kind": "COMMON",
+   "substanceId": 1611
+  },
+  {
+   "alias": "bifidobacterium longum",
+   "kind": "COMMON",
+   "substanceId": 1612
+  },
+  {
+   "alias": "b. longum",
+   "kind": "COMMON",
+   "substanceId": 1612
+  },
+  {
+   "alias": "bifidobacterium longum ha-135",
+   "kind": "COMMON",
+   "substanceId": 1612
+  },
+  {
+   "alias": "bifidobacterium breve",
+   "kind": "COMMON",
+   "substanceId": 1613
+  },
+  {
+   "alias": "b. breve",
+   "kind": "COMMON",
+   "substanceId": 1613
+  },
+  {
+   "alias": "bifodobacterium breve",
+   "kind": "COMMON",
+   "substanceId": 1613
+  },
+  {
+   "alias": "bifidobacterium infantis",
+   "kind": "COMMON",
+   "substanceId": 1614
+  },
+  {
+   "alias": "bifidobacterium longum subsp. infantis",
+   "kind": "COMMON",
+   "substanceId": 1614
+  },
+  {
+   "alias": "b. infantis",
+   "kind": "COMMON",
+   "substanceId": 1614
+  },
+  {
+   "alias": "bifidobacterium lactis",
+   "kind": "COMMON",
+   "substanceId": 1615
+  },
+  {
+   "alias": "bifidobacterium animalis subsp. lactis",
+   "kind": "COMMON",
+   "substanceId": 1615
+  },
+  {
+   "alias": "bifidobacterium animalis lactis",
+   "kind": "COMMON",
+   "substanceId": 1615
+  },
+  {
+   "alias": "b. lactis",
+   "kind": "COMMON",
+   "substanceId": 1615
+  },
+  {
+   "alias": "streptococcus thermophilus",
+   "kind": "COMMON",
+   "substanceId": 1616
+  },
+  {
+   "alias": "s. thermophilus",
+   "kind": "COMMON",
+   "substanceId": 1616
+  },
+  {
+   "alias": "streptococcus thermophiklus",
+   "kind": "COMMON",
+   "substanceId": 1616
+  },
+  {
+   "alias": "streptococcus thermophilus ha-110",
+   "kind": "COMMON",
+   "substanceId": 1616
+  },
+  {
+   "alias": "bacillus coagulans",
+   "kind": "COMMON",
+   "substanceId": 1617
+  },
+  {
+   "alias": "b. coagulans",
+   "kind": "COMMON",
+   "substanceId": 1617
+  },
+  {
+   "alias": "heyndrickxia coagulans",
+   "kind": "COMMON",
+   "substanceId": 1617
+  },
+  {
+   "alias": "weizmannia coagulans",
+   "kind": "COMMON",
+   "substanceId": 1617
+  },
+  {
+   "alias": "propionibacterium freudenreichii",
+   "kind": "COMMON",
+   "substanceId": 1618
+  },
+  {
+   "alias": "propionibacterium shermanii",
+   "kind": "COMMON",
+   "substanceId": 1618
+  },
+  {
+   "alias": "propionibacterium shermanii ha-182",
+   "kind": "COMMON",
+   "substanceId": 1618
+  },
+  {
+   "alias": "propionibacterium freudenreichii subsp. shermanii",
+   "kind": "COMMON",
+   "substanceId": 1618
+  },
+  {
+   "alias": "andrographis",
+   "kind": "COMMON",
+   "substanceId": 1020
+  },
+  {
+   "alias": "andrographis paniculata",
+   "kind": "COMMON",
+   "substanceId": 1020
+  },
+  {
+   "alias": "dong quai",
+   "kind": "COMMON",
+   "substanceId": 1021
+  },
+  {
+   "alias": "angelica sinensis",
+   "kind": "COMMON",
+   "substanceId": 1021
+  },
+  {
+   "alias": "tang kuei",
+   "kind": "COMMON",
+   "substanceId": 1021
+  },
+  {
+   "alias": "aronia",
+   "kind": "COMMON",
+   "substanceId": 1022
+  },
+  {
+   "alias": "aronia melanocarpa",
+   "kind": "COMMON",
+   "substanceId": 1022
+  },
+  {
+   "alias": "chokeberry",
+   "kind": "COMMON",
+   "substanceId": 1022
+  },
+  {
+   "alias": "burdock",
+   "kind": "COMMON",
+   "substanceId": 1023
+  },
+  {
+   "alias": "burdock root",
+   "kind": "COMMON",
+   "substanceId": 1023
+  },
+  {
+   "alias": "arctium lappa",
+   "kind": "COMMON",
+   "substanceId": 1023
+  },
+  {
+   "alias": "cacao",
+   "kind": "COMMON",
+   "substanceId": 1024
+  },
+  {
+   "alias": "cocoa",
+   "kind": "COMMON",
+   "substanceId": 1024
+  },
+  {
+   "alias": "cocoa extract",
+   "kind": "COMMON",
+   "substanceId": 1024
+  },
+  {
+   "alias": "theobroma cacao",
+   "kind": "COMMON",
+   "substanceId": 1024
+  },
+  {
+   "alias": "camu camu",
+   "kind": "COMMON",
+   "substanceId": 1025
+  },
+  {
+   "alias": "camu camu extract",
+   "kind": "COMMON",
+   "substanceId": 1025
+  },
+  {
+   "alias": "myrciaria dubia",
+   "kind": "COMMON",
+   "substanceId": 1025
+  },
+  {
+   "alias": "catuaba",
+   "kind": "COMMON",
+   "substanceId": 1026
+  },
+  {
+   "alias": "chia",
+   "kind": "COMMON",
+   "substanceId": 1027
+  },
+  {
+   "alias": "chia seed",
+   "kind": "COMMON",
+   "substanceId": 1027
+  },
+  {
+   "alias": "chia seeds",
+   "kind": "COMMON",
+   "substanceId": 1027
+  },
+  {
+   "alias": "salvia hispanica",
+   "kind": "COMMON",
+   "substanceId": 1027
+  },
+  {
+   "alias": "codonopsis",
+   "kind": "COMMON",
+   "substanceId": 1028
+  },
+  {
+   "alias": "codonopsis pilosula",
+   "kind": "COMMON",
+   "substanceId": 1028
+  },
+  {
+   "alias": "dang shen",
+   "kind": "COMMON",
+   "substanceId": 1028
+  },
+  {
+   "alias": "damiana",
+   "kind": "COMMON",
+   "substanceId": 1029
+  },
+  {
+   "alias": "turnera diffusa",
+   "kind": "COMMON",
+   "substanceId": 1029
+  },
+  {
+   "alias": "fennel",
+   "kind": "COMMON",
+   "substanceId": 1030
+  },
+  {
+   "alias": "fennel seed",
+   "kind": "COMMON",
+   "substanceId": 1030
+  },
+  {
+   "alias": "foeniculum vulgare",
+   "kind": "COMMON",
+   "substanceId": 1030
+  },
+  {
+   "alias": "fo-ti",
+   "kind": "COMMON",
+   "substanceId": 1031
+  },
+  {
+   "alias": "he shou wu",
+   "kind": "COMMON",
+   "substanceId": 1031
+  },
+  {
+   "alias": "polygonum multiflorum",
+   "kind": "COMMON",
+   "substanceId": 1031
+  },
+  {
+   "alias": "guggul",
+   "kind": "COMMON",
+   "substanceId": 1032
+  },
+  {
+   "alias": "guggulu",
+   "kind": "COMMON",
+   "substanceId": 1032
+  },
+  {
+   "alias": "guggul extract",
+   "kind": "COMMON",
+   "substanceId": 1032
+  },
+  {
+   "alias": "commiphora mukul",
+   "kind": "COMMON",
+   "substanceId": 1032
+  },
+  {
+   "alias": "gotu kola",
+   "kind": "COMMON",
+   "substanceId": 1033
+  },
+  {
+   "alias": "centella asiatica",
+   "kind": "COMMON",
+   "substanceId": 1033
+  },
+  {
+   "alias": "centella",
+   "kind": "COMMON",
+   "substanceId": 1033
+  },
+  {
+   "alias": "centella asiatica extract",
+   "kind": "COMMON",
+   "substanceId": 1033
+  },
+  {
+   "alias": "hawthorn",
+   "kind": "COMMON",
+   "substanceId": 1034
+  },
+  {
+   "alias": "crataegus",
+   "kind": "COMMON",
+   "substanceId": 1034
+  },
+  {
+   "alias": "crataegus monogyna",
+   "kind": "COMMON",
+   "substanceId": 1034
+  },
+  {
+   "alias": "hawthorn berry",
+   "kind": "COMMON",
+   "substanceId": 1034
+  },
+  {
+   "alias": "horsetail",
+   "kind": "COMMON",
+   "substanceId": 1035
+  },
+  {
+   "alias": "equisetum arvense",
+   "kind": "COMMON",
+   "substanceId": 1035
+  },
+  {
+   "alias": "mangosteen",
+   "kind": "COMMON",
+   "substanceId": 1036
+  },
+  {
+   "alias": "garcinia mangostana",
+   "kind": "COMMON",
+   "substanceId": 1036
+  },
+  {
+   "alias": "maqui",
+   "kind": "COMMON",
+   "substanceId": 1037
+  },
+  {
+   "alias": "maqui berry",
+   "kind": "COMMON",
+   "substanceId": 1037
+  },
+  {
+   "alias": "aristotelia chilensis",
+   "kind": "COMMON",
+   "substanceId": 1037
+  },
+  {
+   "alias": "monk fruit",
+   "kind": "COMMON",
+   "substanceId": 1038
+  },
+  {
+   "alias": "luo han guo",
+   "kind": "COMMON",
+   "substanceId": 1038
+  },
+  {
+   "alias": "lo han guo",
+   "kind": "COMMON",
+   "substanceId": 1038
+  },
+  {
+   "alias": "siraitia grosvenorii",
+   "kind": "COMMON",
+   "substanceId": 1038
+  },
+  {
+   "alias": "muira puama",
+   "kind": "COMMON",
+   "substanceId": 1039
+  },
+  {
+   "alias": "ptychopetalum olacoides",
+   "kind": "COMMON",
+   "substanceId": 1039
+  },
+  {
+   "alias": "neem",
+   "kind": "COMMON",
+   "substanceId": 1040
+  },
+  {
+   "alias": "azadirachta indica",
+   "kind": "COMMON",
+   "substanceId": 1040
+  },
+  {
+   "alias": "noni",
+   "kind": "COMMON",
+   "substanceId": 1041
+  },
+  {
+   "alias": "noni fruit",
+   "kind": "COMMON",
+   "substanceId": 1041
+  },
+  {
+   "alias": "morinda citrifolia",
+   "kind": "COMMON",
+   "substanceId": 1041
+  },
+  {
+   "alias": "peony",
+   "kind": "COMMON",
+   "substanceId": 1042
+  },
+  {
+   "alias": "white peony",
+   "kind": "COMMON",
+   "substanceId": 1042
+  },
+  {
+   "alias": "paeonia lactiflora",
+   "kind": "COMMON",
+   "substanceId": 1042
+  },
+  {
+   "alias": "phellodendron",
+   "kind": "COMMON",
+   "substanceId": 1043
+  },
+  {
+   "alias": "phellodendron bark",
+   "kind": "COMMON",
+   "substanceId": 1043
+  },
+  {
+   "alias": "phellodendron amurense",
+   "kind": "COMMON",
+   "substanceId": 1043
+  },
+  {
+   "alias": "red clover",
+   "kind": "COMMON",
+   "substanceId": 1044
+  },
+  {
+   "alias": "trifolium pratense",
+   "kind": "COMMON",
+   "substanceId": 1044
+  },
+  {
+   "alias": "rehmannia",
+   "kind": "COMMON",
+   "substanceId": 1045
+  },
+  {
+   "alias": "rehmannia glutinosa",
+   "kind": "COMMON",
+   "substanceId": 1045
+  },
+  {
+   "alias": "rosemary",
+   "kind": "COMMON",
+   "substanceId": 1046
+  },
+  {
+   "alias": "rosemary extract",
+   "kind": "COMMON",
+   "substanceId": 1046
+  },
+  {
+   "alias": "rosmarinus officinalis",
+   "kind": "COMMON",
+   "substanceId": 1046
+  },
+  {
+   "alias": "sage",
+   "kind": "COMMON",
+   "substanceId": 1047
+  },
+  {
+   "alias": "sage leaf",
+   "kind": "COMMON",
+   "substanceId": 1047
+  },
+  {
+   "alias": "salvia officinalis",
+   "kind": "COMMON",
+   "substanceId": 1047
+  },
+  {
+   "alias": "sea buckthorn",
+   "kind": "COMMON",
+   "substanceId": 1048
+  },
+  {
+   "alias": "hippophae rhamnoides",
+   "kind": "COMMON",
+   "substanceId": 1048
+  },
+  {
+   "alias": "skullcap",
+   "kind": "COMMON",
+   "substanceId": 1049
+  },
+  {
+   "alias": "scutellaria lateriflora",
+   "kind": "COMMON",
+   "substanceId": 1049
+  },
+  {
+   "alias": "thyme",
+   "kind": "COMMON",
+   "substanceId": 1050
+  },
+  {
+   "alias": "thymus vulgaris",
+   "kind": "COMMON",
+   "substanceId": 1050
+  },
+  {
+   "alias": "uva ursi",
+   "kind": "COMMON",
+   "substanceId": 1051
+  },
+  {
+   "alias": "bearberry",
+   "kind": "COMMON",
+   "substanceId": 1051
+  },
+  {
+   "alias": "arctostaphylos uva-ursi",
+   "kind": "COMMON",
+   "substanceId": 1051
+  },
+  {
+   "alias": "wild lettuce",
+   "kind": "COMMON",
+   "substanceId": 1052
+  },
+  {
+   "alias": "lactuca virosa",
+   "kind": "COMMON",
+   "substanceId": 1052
+  },
+  {
+   "alias": "yellow dock",
+   "kind": "COMMON",
+   "substanceId": 1053
+  },
+  {
+   "alias": "rumex crispus",
+   "kind": "COMMON",
+   "substanceId": 1053
+  },
+  {
+   "alias": "california poppy",
+   "kind": "COMMON",
+   "substanceId": 1054
+  },
+  {
+   "alias": "eschscholzia californica",
+   "kind": "COMMON",
+   "substanceId": 1054
+  },
+  {
+   "alias": "cleavers",
+   "kind": "COMMON",
+   "substanceId": 1055
+  },
+  {
+   "alias": "clivers",
+   "kind": "COMMON",
+   "substanceId": 1055
+  },
+  {
+   "alias": "galium aparine",
+   "kind": "COMMON",
+   "substanceId": 1055
+  },
+  {
+   "alias": "buchu",
+   "kind": "COMMON",
+   "substanceId": 1056
+  },
+  {
+   "alias": "agathosma betulina",
+   "kind": "COMMON",
+   "substanceId": 1056
+  },
+  {
+   "alias": "fucoidan",
+   "kind": "COMMON",
+   "substanceId": 1312
+  },
+  {
+   "alias": "fucoxanthin",
+   "kind": "COMMON",
+   "substanceId": 1313
+  },
+  {
+   "alias": "kelp",
+   "kind": "COMMON",
+   "substanceId": 1057
+  },
+  {
+   "alias": "laminaria",
+   "kind": "COMMON",
+   "substanceId": 1057
+  },
+  {
+   "alias": "ascophyllum nodosum",
+   "kind": "COMMON",
+   "substanceId": 1057
+  },
+  {
+   "alias": "ascophyllum nodosum seaweed powder",
+   "kind": "COMMON",
+   "substanceId": 1057
+  },
+  {
+   "alias": "atlantic kelp",
+   "kind": "COMMON",
+   "substanceId": 1057
+  },
+  {
+   "alias": "dunaliella",
+   "kind": "COMMON",
+   "substanceId": 1058
+  },
+  {
+   "alias": "dunaliella salina",
+   "kind": "COMMON",
+   "substanceId": 1058
+  },
+  {
+   "alias": "euglena",
+   "kind": "COMMON",
+   "substanceId": 1059
+  },
+  {
+   "alias": "euglena gracilis",
+   "kind": "COMMON",
+   "substanceId": 1059
+  },
+  {
+   "alias": "agaricus blazei",
+   "kind": "COMMON",
+   "substanceId": 1060
+  },
+  {
+   "alias": "agaricus",
+   "kind": "COMMON",
+   "substanceId": 1060
+  },
+  {
+   "alias": "agaricus mushroom",
+   "kind": "COMMON",
+   "substanceId": 1060
+  },
+  {
+   "alias": "poria",
+   "kind": "COMMON",
+   "substanceId": 1061
+  },
+  {
+   "alias": "poria mushroom",
+   "kind": "COMMON",
+   "substanceId": 1061
+  },
+  {
+   "alias": "poria cocos",
+   "kind": "COMMON",
+   "substanceId": 1061
+  },
+  {
+   "alias": "fu ling",
+   "kind": "COMMON",
+   "substanceId": 1061
+  },
+  {
+   "alias": "tremella",
+   "kind": "COMMON",
+   "substanceId": 1062
+  },
+  {
+   "alias": "tremella fuciformis",
+   "kind": "COMMON",
+   "substanceId": 1062
+  },
+  {
+   "alias": "silver ear fungus",
+   "kind": "COMMON",
+   "substanceId": 1062
+  },
+  {
+   "alias": "phellinus linteus",
+   "kind": "COMMON",
+   "substanceId": 1063
+  },
+  {
+   "alias": "mesima",
+   "kind": "COMMON",
+   "substanceId": 1063
+  },
+  {
+   "alias": "meshima",
+   "kind": "COMMON",
+   "substanceId": 1063
+  },
+  {
+   "alias": "borage oil",
+   "kind": "COMMON",
+   "substanceId": 409
+  },
+  {
+   "alias": "borage seed oil",
+   "kind": "COMMON",
+   "substanceId": 409
+  },
+  {
+   "alias": "black currant seed oil",
+   "kind": "COMMON",
+   "substanceId": 410
+  },
+  {
+   "alias": "flaxseed oil",
+   "kind": "COMMON",
+   "substanceId": 411
+  },
+  {
+   "alias": "flax oil",
+   "kind": "COMMON",
+   "substanceId": 411
+  },
+  {
+   "alias": "linseed oil",
+   "kind": "COMMON",
+   "substanceId": 411
+  },
+  {
+   "alias": "cod liver oil",
+   "kind": "COMMON",
+   "substanceId": 412
+  },
+  {
+   "alias": "fish liver oil",
+   "kind": "COMMON",
+   "substanceId": 412
+  },
+  {
+   "alias": "sea buckthorn oil",
+   "kind": "COMMON",
+   "substanceId": 413
+  },
+  {
+   "alias": "squalene",
+   "kind": "COMMON",
+   "substanceId": 414
+  },
+  {
+   "alias": "ceramide",
+   "kind": "COMMON",
+   "substanceId": 415
+  },
+  {
+   "alias": "ceramides",
+   "kind": "COMMON",
+   "substanceId": 415
+  },
+  {
+   "alias": "phytoceramides",
+   "kind": "COMMON",
+   "substanceId": 415
+  },
+  {
+   "alias": "sphingomyelin",
+   "kind": "COMMON",
+   "substanceId": 416
+  },
+  {
+   "alias": "phosphatidylinositol",
+   "kind": "COMMON",
+   "substanceId": 417
+  },
+  {
+   "alias": "phospatidylinositol",
+   "kind": "COMMON",
+   "substanceId": 417
+  },
+  {
+   "alias": "phosphatidylethanolamine",
+   "kind": "COMMON",
+   "substanceId": 418
+  },
+  {
+   "alias": "phosphatidic acid",
+   "kind": "COMMON",
+   "substanceId": 419
+  },
+  {
+   "alias": "docosapentaenoic acid",
+   "kind": "COMMON",
+   "substanceId": 420
+  },
+  {
+   "alias": "dpa",
+   "kind": "COMMON",
+   "substanceId": 420
+  },
+  {
+   "alias": "l-alanine",
+   "kind": "COMMON",
+   "substanceId": 528
+  },
+  {
+   "alias": "alanine",
+   "kind": "COMMON",
+   "substanceId": 528
+  },
+  {
+   "alias": "l-asparagine",
+   "kind": "COMMON",
+   "substanceId": 529
+  },
+  {
+   "alias": "asparagine",
+   "kind": "COMMON",
+   "substanceId": 529
+  },
+  {
+   "alias": "l-aspartic acid",
+   "kind": "COMMON",
+   "substanceId": 530
+  },
+  {
+   "alias": "aspartic acid",
+   "kind": "COMMON",
+   "substanceId": 530
+  },
+  {
+   "alias": "d-aspartic acid",
+   "kind": "COMMON",
+   "substanceId": 531
+  },
+  {
+   "alias": "dasa",
+   "kind": "COMMON",
+   "substanceId": 531
+  },
+  {
+   "alias": "l-cysteine",
+   "kind": "COMMON",
+   "substanceId": 532
+  },
+  {
+   "alias": "cysteine",
+   "kind": "COMMON",
+   "substanceId": 532
+  },
+  {
+   "alias": "glutamic acid",
+   "kind": "COMMON",
+   "substanceId": 533
+  },
+  {
+   "alias": "l-glutamic acid",
+   "kind": "COMMON",
+   "substanceId": 533
+  },
+  {
+   "alias": "l-phenylalanine",
+   "kind": "COMMON",
+   "substanceId": 534
+  },
+  {
+   "alias": "phenylalanine",
+   "kind": "COMMON",
+   "substanceId": 534
+  },
+  {
+   "alias": "l-proline",
+   "kind": "COMMON",
+   "substanceId": 535
+  },
+  {
+   "alias": "proline",
+   "kind": "COMMON",
+   "substanceId": 535
+  },
+  {
+   "alias": "l-serine",
+   "kind": "COMMON",
+   "substanceId": 536
+  },
+  {
+   "alias": "serine",
+   "kind": "COMMON",
+   "substanceId": 536
+  },
+  {
+   "alias": "l-threonine",
+   "kind": "COMMON",
+   "substanceId": 537
+  },
+  {
+   "alias": "threonine",
+   "kind": "COMMON",
+   "substanceId": 537
+  },
+  {
+   "alias": "hydroxyproline",
+   "kind": "COMMON",
+   "substanceId": 538
+  },
+  {
+   "alias": "l-hydroxyproline",
+   "kind": "COMMON",
+   "substanceId": 538
+  },
+  {
+   "alias": "carnosine",
+   "kind": "COMMON",
+   "substanceId": 539
+  },
+  {
+   "alias": "l-carnosine",
+   "kind": "COMMON",
+   "substanceId": 539
+  },
+  {
+   "alias": "beta-alanyl-l-histidine",
+   "kind": "COMMON",
+   "substanceId": 539
+  },
+  {
+   "alias": "ergothioneine",
+   "kind": "COMMON",
+   "substanceId": 540
+  },
+  {
+   "alias": "l-ergothioneine",
+   "kind": "COMMON",
+   "substanceId": 540
+  },
+  {
+   "alias": "sarcosine",
+   "kind": "COMMON",
+   "substanceId": 541
+  },
+  {
+   "alias": "dmae",
+   "kind": "COMMON",
+   "substanceId": 542
+  },
+  {
+   "alias": "deanol",
+   "kind": "COMMON",
+   "substanceId": 542
+  },
+  {
+   "alias": "dimethylaminoethanol",
+   "kind": "COMMON",
+   "substanceId": 542
+  },
+  {
+   "alias": "propionyl-l-carnitine",
+   "kind": "COMMON",
+   "substanceId": 543
+  },
+  {
+   "alias": "propionyl carnitine",
+   "kind": "COMMON",
+   "substanceId": 543
+  },
+  {
+   "alias": "zinc carnosine",
+   "kind": "COMMON",
+   "substanceId": 1314
+  },
+  {
+   "alias": "zinc-l-carnosine",
+   "kind": "COMMON",
+   "substanceId": 1314
+  },
+  {
+   "alias": "pepzin gi",
+   "kind": "COMMON",
+   "substanceId": 1314
+  },
+  {
+   "alias": "adenosine triphosphate",
+   "kind": "COMMON",
+   "substanceId": 1315
+  },
+  {
+   "alias": "atp",
+   "kind": "COMMON",
+   "substanceId": 1315
+  },
+  {
+   "alias": "adenosine 5-triphosphate disodium",
+   "kind": "COMMON",
+   "substanceId": 1315
+  },
+  {
+   "alias": "peak atp",
+   "kind": "COMMON",
+   "substanceId": 1315
+  },
+  {
+   "alias": "nitrosigine",
+   "kind": "COMMON",
+   "substanceId": 1316
+  },
+  {
+   "alias": "arginine silicate inositol",
+   "kind": "COMMON",
+   "substanceId": 1316
+  },
+  {
+   "alias": "inositol-stabilized arginine silicate",
+   "kind": "COMMON",
+   "substanceId": 1316
+  },
+  {
+   "alias": "theacrine",
+   "kind": "COMMON",
+   "substanceId": 1317
+  },
+  {
+   "alias": "teacrine",
+   "kind": "COMMON",
+   "substanceId": 1317
+  },
+  {
+   "alias": "tetramethyluric acid",
+   "kind": "COMMON",
+   "substanceId": 1317
+  },
+  {
+   "alias": "methylliberine",
+   "kind": "COMMON",
+   "substanceId": 1318
+  },
+  {
+   "alias": "dynamine",
+   "kind": "COMMON",
+   "substanceId": 1318
+  },
+  {
+   "alias": "paraxanthine",
+   "kind": "COMMON",
+   "substanceId": 1319
+  },
+  {
+   "alias": "enfinity",
+   "kind": "COMMON",
+   "substanceId": 1319
+  },
+  {
+   "alias": "theobromine",
+   "kind": "COMMON",
+   "substanceId": 1320
+  },
+  {
+   "alias": "higenamine",
+   "kind": "COMMON",
+   "substanceId": 1321
+  },
+  {
+   "alias": "hordenine",
+   "kind": "COMMON",
+   "substanceId": 1322
+  },
+  {
+   "alias": "octopamine",
+   "kind": "COMMON",
+   "substanceId": 1323
+  },
+  {
+   "alias": "phenylethylamine",
+   "kind": "COMMON",
+   "substanceId": 1324
+  },
+  {
+   "alias": "phenethylamine",
+   "kind": "COMMON",
+   "substanceId": 1324
+  },
+  {
+   "alias": "rauwolscine",
+   "kind": "COMMON",
+   "substanceId": 1325
+  },
+  {
+   "alias": "alpha yohimbine",
+   "kind": "COMMON",
+   "substanceId": 1325
+  },
+  {
+   "alias": "vinpocetine",
+   "kind": "COMMON",
+   "substanceId": 1326
+  },
+  {
+   "alias": "picamilon",
+   "kind": "COMMON",
+   "substanceId": 1327
+  },
+  {
+   "alias": "ecdysterone",
+   "kind": "COMMON",
+   "substanceId": 1328
+  },
+  {
+   "alias": "20-hydroxyecdysone",
+   "kind": "COMMON",
+   "substanceId": 1328
+  },
+  {
+   "alias": "beta-ecdysone",
+   "kind": "COMMON",
+   "substanceId": 1328
+  },
+  {
+   "alias": "turkesterone",
+   "kind": "COMMON",
+   "substanceId": 1329
+  },
+  {
+   "alias": "11,20-dihydroxyecdysone",
+   "kind": "COMMON",
+   "substanceId": 1329
+  },
+  {
+   "alias": "laxogenin",
+   "kind": "COMMON",
+   "substanceId": 1330
+  },
+  {
+   "alias": "5a-hydroxy laxogenin",
+   "kind": "COMMON",
+   "substanceId": 1330
+  },
+  {
+   "alias": "5-alpha-hydroxy laxogenin",
+   "kind": "COMMON",
+   "substanceId": 1330
+  },
+  {
+   "alias": "pterostilbene",
+   "kind": "COMMON",
+   "substanceId": 1331
+  },
+  {
+   "alias": "pteropure",
+   "kind": "COMMON",
+   "substanceId": 1331
+  },
+  {
+   "alias": "fisetin",
+   "kind": "COMMON",
+   "substanceId": 1332
+  },
+  {
+   "alias": "hesperidin",
+   "kind": "COMMON",
+   "substanceId": 1333
+  },
+  {
+   "alias": "rutin",
+   "kind": "COMMON",
+   "substanceId": 1334
+  },
+  {
+   "alias": "indole-3-carbinol",
+   "kind": "COMMON",
+   "substanceId": 1335
+  },
+  {
+   "alias": "i3c",
+   "kind": "COMMON",
+   "substanceId": 1335
+  },
+  {
+   "alias": "raspberry ketone",
+   "kind": "COMMON",
+   "substanceId": 1336
+  },
+  {
+   "alias": "raspberry ketones",
+   "kind": "COMMON",
+   "substanceId": 1336
+  },
+  {
+   "alias": "honokiol",
+   "kind": "COMMON",
+   "substanceId": 1337
+  },
+  {
+   "alias": "d-ribose",
+   "kind": "COMMON",
+   "substanceId": 1338
+  },
+  {
+   "alias": "ribose",
+   "kind": "COMMON",
+   "substanceId": 1338
+  },
+  {
+   "alias": "d-mannose",
+   "kind": "COMMON",
+   "substanceId": 1339
+  },
+  {
+   "alias": "mannose",
+   "kind": "COMMON",
+   "substanceId": 1339
+  },
+  {
+   "alias": "inulin",
+   "kind": "COMMON",
+   "substanceId": 1340
+  },
+  {
+   "alias": "chicory inulin",
+   "kind": "COMMON",
+   "substanceId": 1340
+  },
+  {
+   "alias": "agave inulin",
+   "kind": "COMMON",
+   "substanceId": 1340
+  },
+  {
+   "alias": "pectin",
+   "kind": "COMMON",
+   "substanceId": 1341
+  },
+  {
+   "alias": "apple pectin",
+   "kind": "COMMON",
+   "substanceId": 1341
+  },
+  {
+   "alias": "citrus pectin",
+   "kind": "COMMON",
+   "substanceId": 1341
+  },
+  {
+   "alias": "galactooligosaccharides",
+   "kind": "COMMON",
+   "substanceId": 1342
+  },
+  {
+   "alias": "gos",
+   "kind": "COMMON",
+   "substanceId": 1342
+  },
+  {
+   "alias": "xylooligosaccharides",
+   "kind": "COMMON",
+   "substanceId": 1343
+  },
+  {
+   "alias": "xos",
+   "kind": "COMMON",
+   "substanceId": 1343
+  },
+  {
+   "alias": "resistant starch",
+   "kind": "COMMON",
+   "substanceId": 1344
+  },
+  {
+   "alias": "butyrate",
+   "kind": "COMMON",
+   "substanceId": 1345
+  },
+  {
+   "alias": "sodium butyrate",
+   "kind": "COMMON",
+   "substanceId": 1345
+  },
+  {
+   "alias": "calcium magnesium butyrate",
+   "kind": "COMMON",
+   "substanceId": 1345
+  },
+  {
+   "alias": "propolis",
+   "kind": "COMMON",
+   "substanceId": 1346
+  },
+  {
+   "alias": "bee propolis",
+   "kind": "COMMON",
+   "substanceId": 1346
+  },
+  {
+   "alias": "royal jelly",
+   "kind": "COMMON",
+   "substanceId": 1347
+  },
+  {
+   "alias": "bee pollen",
+   "kind": "COMMON",
+   "substanceId": 1348
+  },
+  {
+   "alias": "ox bile",
+   "kind": "COMMON",
+   "substanceId": 1349
+  },
+  {
+   "alias": "bile salts",
+   "kind": "COMMON",
+   "substanceId": 1349
+  },
+  {
+   "alias": "lactoferrin",
+   "kind": "COMMON",
+   "substanceId": 1350
+  },
+  {
+   "alias": "bovine lactoferrin",
+   "kind": "COMMON",
+   "substanceId": 1350
+  },
+  {
+   "alias": "sulfur",
+   "kind": "COMMON",
+   "substanceId": 220
+  },
+  {
+   "alias": "sulphur",
+   "kind": "COMMON",
+   "substanceId": 220
+  },
+  {
+   "alias": "soy protein",
+   "kind": "COMMON",
+   "substanceId": 1351
+  },
+  {
+   "alias": "soy protein isolate",
+   "kind": "COMMON",
+   "substanceId": 1351
+  },
+  {
+   "alias": "rice protein",
+   "kind": "COMMON",
+   "substanceId": 1352
+  },
+  {
+   "alias": "brown rice protein",
+   "kind": "COMMON",
+   "substanceId": 1352
+  },
+  {
+   "alias": "egg protein",
+   "kind": "COMMON",
+   "substanceId": 1353
+  },
+  {
+   "alias": "egg white protein",
+   "kind": "COMMON",
+   "substanceId": 1353
+  },
+  {
+   "alias": "hemp protein",
+   "kind": "COMMON",
+   "substanceId": 1354
+  },
+  {
+   "alias": "tocotrienols",
+   "kind": "COMMON",
+   "substanceId": 16
+  },
+  {
+   "alias": "tocotrienol",
+   "kind": "COMMON",
+   "substanceId": 16
+  },
+  {
+   "alias": "mixed tocotrienols",
+   "kind": "COMMON",
+   "substanceId": 16
+  },
+  {
+   "alias": "vitamin e (tocotrienol unspecified)",
+   "kind": "COMMON",
+   "substanceId": 16
+  },
+  {
+   "alias": "vitamin e (delta tocotrienol)",
+   "kind": "COMMON",
+   "substanceId": 16
+  },
+  {
+   "alias": "vitamin e (gamma tocotrienol)",
+   "kind": "COMMON",
+   "substanceId": 16
+  },
+  {
+   "alias": "vitamin e (alpha tocotrienol)",
+   "kind": "COMMON",
+   "substanceId": 16
+  },
+  {
+   "alias": "vitamin e (beta tocotrienol)",
+   "kind": "COMMON",
+   "substanceId": 16
+  },
+  {
+   "alias": "gamma tocopherol",
+   "kind": "COMMON",
+   "substanceId": 17
+  },
+  {
+   "alias": "delta tocopherol",
+   "kind": "COMMON",
+   "substanceId": 17
+  },
+  {
+   "alias": "beta-tocopherol",
+   "kind": "COMMON",
+   "substanceId": 17
+  },
+  {
+   "alias": "vitamin e (delta tocopherol)",
+   "kind": "COMMON",
+   "substanceId": 17
+  },
+  {
+   "alias": "vitamin e (beta tocopherol)",
+   "kind": "COMMON",
+   "substanceId": 17
+  },
+  {
+   "alias": "vitamin e (gamma tocopherol)",
+   "kind": "COMMON",
+   "substanceId": 17
+  },
+  {
+   "alias": "lactase",
+   "kind": "COMMON",
+   "substanceId": 1355
+  },
+  {
+   "alias": "beta-galactosidase",
+   "kind": "COMMON",
+   "substanceId": 1355
+  },
+  {
+   "alias": "alpha-galactosidase",
+   "kind": "COMMON",
+   "substanceId": 1356
+  },
+  {
+   "alias": "papain",
+   "kind": "COMMON",
+   "substanceId": 1357
+  },
+  {
+   "alias": "pepsin",
+   "kind": "COMMON",
+   "substanceId": 1358
+  },
+  {
+   "alias": "phytase",
+   "kind": "COMMON",
+   "substanceId": 1359
+  },
+  {
+   "alias": "4-phytase",
+   "kind": "COMMON",
+   "substanceId": 1359
+  },
+  {
+   "alias": "glucoamylase",
+   "kind": "COMMON",
+   "substanceId": 1360
+  },
+  {
+   "alias": "amyloglucosidase",
+   "kind": "COMMON",
+   "substanceId": 1360
+  },
+  {
+   "alias": "hemicellulase",
+   "kind": "COMMON",
+   "substanceId": 1361
+  },
+  {
+   "alias": "superoxide dismutase",
+   "kind": "COMMON",
+   "substanceId": 1362
+  },
+  {
+   "alias": "dipeptidyl peptidase 4",
+   "kind": "COMMON",
+   "substanceId": 1363
+  },
+  {
+   "alias": "dipeptidyl peptidase iv",
+   "kind": "COMMON",
+   "substanceId": 1363
+  },
+  {
+   "alias": "dpp-iv",
+   "kind": "COMMON",
+   "substanceId": 1363
+  },
+  {
+   "alias": "saccharomyces boulardii",
+   "kind": "COMMON",
+   "substanceId": 1619
+  },
+  {
+   "alias": "s. boulardii",
+   "kind": "COMMON",
+   "substanceId": 1619
+  },
+  {
+   "alias": "saccharomyces boullardii",
+   "kind": "COMMON",
+   "substanceId": 1619
+  },
+  {
+   "alias": "bacillus subtilis",
+   "kind": "COMMON",
+   "substanceId": 1620
+  },
+  {
+   "alias": "b. subtilis",
+   "kind": "COMMON",
+   "substanceId": 1620
+  },
+  {
+   "alias": "bacillus subtilis natto",
+   "kind": "COMMON",
+   "substanceId": 1620
+  },
+  {
+   "alias": "bacillus clausii",
+   "kind": "COMMON",
+   "substanceId": 1621
+  },
+  {
+   "alias": "lactobacillus bulgaricus",
+   "kind": "COMMON",
+   "substanceId": 1622
+  },
+  {
+   "alias": "lactobacillus delbrueckii bulgaricus",
+   "kind": "COMMON",
+   "substanceId": 1622
+  },
+  {
+   "alias": "lactobacillus delbrueckii subsp. bulgaricus",
+   "kind": "COMMON",
+   "substanceId": 1622
+  },
+  {
+   "alias": "lactobacillus crispatus",
+   "kind": "COMMON",
+   "substanceId": 1623
+  },
+  {
+   "alias": "lactobacillus johnsonii",
+   "kind": "COMMON",
+   "substanceId": 1624
+  },
+  {
+   "alias": "lactobacillus brevis",
+   "kind": "COMMON",
+   "substanceId": 1625
+  },
+  {
+   "alias": "levilactobacillus brevis",
+   "kind": "COMMON",
+   "substanceId": 1625
+  },
+  {
+   "alias": "l. brevis",
+   "kind": "COMMON",
+   "substanceId": 1625
+  },
+  {
+   "alias": "l-citrulline malate",
+   "kind": "COMMON",
+   "substanceId": 544
+  },
+  {
+   "alias": "citrulline malate 2:1",
+   "kind": "COMMON",
+   "substanceId": 544
+  },
+  {
+   "alias": "l-citrulline malate 2:1",
+   "kind": "COMMON",
+   "substanceId": 544
+  },
+  {
+   "alias": "citrulline malate 1:1",
+   "kind": "COMMON",
+   "substanceId": 544
+  },
+  {
+   "alias": "l-citrulline malate 1:1",
+   "kind": "COMMON",
+   "substanceId": 544
+  },
+  {
+   "alias": "l-citrulline dl-malate",
+   "kind": "COMMON",
+   "substanceId": 544
+  },
+  {
+   "alias": "l-citrulline dl-malate 2:1",
+   "kind": "COMMON",
+   "substanceId": 544
+  },
+  {
+   "alias": "citrulline dl-malate",
+   "kind": "COMMON",
+   "substanceId": 544
+  },
+  {
+   "alias": "curcuminoids",
+   "kind": "COMMON",
+   "substanceId": 1064
+  },
+  {
+   "alias": "curcuminoid",
+   "kind": "COMMON",
+   "substanceId": 1064
+  },
+  {
+   "alias": "total curcuminoids",
+   "kind": "COMMON",
+   "substanceId": 1064
+  },
+  {
+   "alias": "vitamin b1 (benfotiamine)",
+   "kind": "COMMON",
+   "substanceId": 18
+  },
+  {
+   "alias": "sodium copper chlorophyllin",
+   "kind": "COMMON",
+   "substanceId": 1364
+  },
+  {
+   "alias": "copper chlorophyllin",
+   "kind": "COMMON",
+   "substanceId": 1364
+  },
+  {
+   "alias": "broccoli sprout",
+   "kind": "COMMON",
+   "substanceId": 1065
+  },
+  {
+   "alias": "sulforaphane glucosinolate",
+   "kind": "COMMON",
+   "substanceId": 1365
+  },
+  {
+   "alias": "humic acid",
+   "kind": "COMMON",
+   "substanceId": 1367
+  },
+  {
+   "alias": "fulvic and humic acids",
+   "kind": "COMMON",
+   "substanceId": 1368
+  },
+  {
+   "alias": "humic and fulvic acids",
+   "kind": "COMMON",
+   "substanceId": 1368
+  },
+  {
+   "alias": "humic/fulvic mineral blend extract",
+   "kind": "COMMON",
+   "substanceId": 1368
+  },
+  {
+   "alias": "monopotassium phosphate",
+   "kind": "COMMON",
+   "substanceId": 221
+  },
+  {
+   "alias": "potassium dihydrogen phosphate",
+   "kind": "COMMON",
+   "substanceId": 221
+  },
+  {
+   "alias": "monobasic potassium phosphate",
+   "kind": "COMMON",
+   "substanceId": 221
+  },
+  {
+   "alias": "sodium bicarbonate",
+   "kind": "COMMON",
+   "substanceId": 222
+  },
+  {
+   "alias": "baking soda",
+   "kind": "COMMON",
+   "substanceId": 222
+  },
+  {
+   "alias": "table salt",
+   "kind": "COMMON",
+   "substanceId": 223
+  },
+  {
+   "alias": "sea salt",
+   "kind": "COMMON",
+   "substanceId": 223
+  },
+  {
+   "alias": "rock salt",
+   "kind": "COMMON",
+   "substanceId": 223
+  },
+  {
+   "alias": "himalayan salt",
+   "kind": "COMMON",
+   "substanceId": 223
+  },
+  {
+   "alias": "himalayan pink salt",
+   "kind": "COMMON",
+   "substanceId": 223
+  },
+  {
+   "alias": "pink himalayan salt",
+   "kind": "COMMON",
+   "substanceId": 223
+  },
+  {
+   "alias": "himalayan rock salt",
+   "kind": "COMMON",
+   "substanceId": 223
+  },
+  {
+   "alias": "himalayan rock salt - with trace minerals",
+   "kind": "COMMON",
+   "substanceId": 223
+  },
+  {
+   "alias": "green tea",
+   "kind": "COMMON",
+   "substanceId": 1066
+  },
+  {
+   "alias": "green tea leaf",
+   "kind": "COMMON",
+   "substanceId": 1066
+  },
+  {
+   "alias": "green tea leaf extract",
+   "kind": "COMMON",
+   "substanceId": 1066
+  },
+  {
+   "alias": "gpcgold",
+   "kind": "COMMON",
+   "substanceId": 1369
+  },
+  {
+   "alias": "alphasize",
+   "kind": "COMMON",
+   "substanceId": 1370
+  },
+  {
+   "alias": "alphasize alpha gpc",
+   "kind": "COMMON",
+   "substanceId": 1370
+  },
+  {
+   "alias": "lutemax 2020",
+   "kind": "COMMON",
+   "substanceId": 1371
+  },
+  {
+   "alias": "lutemax 2020 lutein",
+   "kind": "COMMON",
+   "substanceId": 1371
+  },
+  {
+   "alias": "baikal skullcap",
+   "kind": "COMMON",
+   "substanceId": 1067
+  },
+  {
+   "alias": "scutellaria baicalensis",
+   "kind": "COMMON",
+   "substanceId": 1067
+  },
+  {
+   "alias": "caffeine anhydrous",
+   "kind": "COMMON",
+   "substanceId": 855
+  },
+  {
+   "alias": "astragalus membranaceus root",
+   "kind": "COMMON",
+   "substanceId": 652
+  },
+  {
+   "alias": "betator",
+   "kind": "COMMON",
+   "substanceId": 510
+  },
+  {
+   "alias": "turmeric root extract",
+   "kind": "COMMON",
+   "substanceId": 1000
+  },
+  {
+   "alias": "organic turmeric root",
+   "kind": "COMMON",
+   "substanceId": 1000
+  },
+  {
+   "alias": "saw palmetto berries extract",
+   "kind": "COMMON",
+   "substanceId": 607
+  },
+  {
+   "alias": "saw palmetto berry extract",
+   "kind": "COMMON",
+   "substanceId": 607
+  },
+  {
+   "alias": "elderberry fruit powder",
+   "kind": "COMMON",
+   "substanceId": 618
+  },
+  {
+   "alias": "cranberry fruit powder",
+   "kind": "COMMON",
+   "substanceId": 625
+  },
+  {
+   "alias": "organic ginger root",
+   "kind": "COMMON",
+   "substanceId": 620
+  },
+  {
+   "alias": "ginger root powder",
+   "kind": "COMMON",
+   "substanceId": 620
+  },
+  {
+   "alias": "indian frankincense",
+   "kind": "COMMON",
+   "substanceId": 632
+  },
+  {
+   "alias": "indian frankincense bark",
+   "kind": "COMMON",
+   "substanceId": 632
+  },
+  {
+   "alias": "schisandra berry",
+   "kind": "COMMON",
+   "substanceId": 653
+  },
+  {
+   "alias": "cordyceps ruiting body extract",
+   "kind": "COMMON",
+   "substanceId": 617
+  },
+  {
+   "alias": "cordyceps fruiting body extract",
+   "kind": "COMMON",
+   "substanceId": 617
+  },
+  {
+   "alias": "chaga fruiting body extract",
+   "kind": "COMMON",
+   "substanceId": 641
+  },
+  {
+   "alias": "lion's mane fruiting body extract",
+   "kind": "COMMON",
+   "substanceId": 615
+  },
+  {
+   "alias": "reishi fruiting body extract",
+   "kind": "COMMON",
+   "substanceId": 616
+  },
+  {
+   "alias": "turkey tails fruiting body extract",
+   "kind": "COMMON",
+   "substanceId": 642
+  },
+  {
+   "alias": "turkey tail fruiting body extract",
+   "kind": "COMMON",
+   "substanceId": 642
+  },
+  {
+   "alias": "astragalus std. ext.",
+   "kind": "COMMON",
+   "substanceId": 652
+  },
+  {
+   "alias": "chlorella cracked soft cell powder",
+   "kind": "COMMON",
+   "substanceId": 631
+  },
+  {
+   "alias": "dandelion root 4:1 extract",
+   "kind": "COMMON",
+   "substanceId": 648
+  },
+  {
+   "alias": "sunflower lecithin powder",
+   "kind": "COMMON",
+   "substanceId": 406
+  },
+  {
+   "alias": "beet root juice powder",
+   "kind": "COMMON",
+   "substanceId": 629
+  },
+  {
+   "alias": "spirulina powder",
+   "kind": "COMMON",
+   "substanceId": 630
+  },
+  {
+   "alias": "vitamin b12 (as methylcobalamin)",
+   "kind": "COMMON",
+   "substanceId": 13
+  },
+  {
+   "alias": "docosahexaenoic acid (dha)",
+   "kind": "COMMON",
+   "substanceId": 401
+  },
+  {
+   "alias": "eicosapentaenoic acid (epa)",
+   "kind": "COMMON",
+   "substanceId": 400
+  },
+  {
+   "alias": "dha",
+   "kind": "COMMON",
+   "substanceId": 401
+  },
+  {
+   "alias": "epa",
+   "kind": "COMMON",
+   "substanceId": 400
+  },
+  {
+   "alias": "eleutherococcus senticosus",
+   "kind": "COMMON",
+   "substanceId": 1005
+  },
+  {
+   "alias": "organic cassia bark",
+   "kind": "COMMON",
+   "substanceId": 627
+  },
+  {
+   "alias": "cassia bark",
+   "kind": "COMMON",
+   "substanceId": 627
+  },
+  {
+   "alias": "bifodobacterium breve ha-129",
+   "kind": "COMMON",
+   "substanceId": 1613
+  },
+  {
+   "alias": "streptococcus thermophiklus ha-110",
+   "kind": "COMMON",
+   "substanceId": 1616
+  },
+  {
+   "alias": "calcium fructoborate",
+   "kind": "COMMON",
+   "substanceId": 213
+  },
+  {
+   "alias": "gpcgold (alpha gpc 50%)",
+   "kind": "COMMON",
+   "substanceId": 963
+  },
+  {
+   "alias": "hydroxocobalamin",
+   "kind": "COMMON",
+   "substanceId": 13
+  },
+  {
+   "alias": "hydroxycobalamin",
+   "kind": "COMMON",
+   "substanceId": 13
+  },
+  {
+   "alias": "adenosylcobalamin",
+   "kind": "COMMON",
+   "substanceId": 13
+  },
+  {
+   "alias": "5-adenosylcobalamin",
+   "kind": "COMMON",
+   "substanceId": 13
+  },
+  {
+   "alias": "vitamin b12 (hydroxycobalamin)",
+   "kind": "COMMON",
+   "substanceId": 13
+  },
+  {
+   "alias": "pyridoxal",
+   "kind": "COMMON",
+   "substanceId": 10
+  },
+  {
+   "alias": "pyridoxamine",
+   "kind": "COMMON",
+   "substanceId": 10
+  },
+  {
+   "alias": "pyridoxine hcl",
+   "kind": "COMMON",
+   "substanceId": 10
+  },
+  {
+   "alias": "pyridoxine hydrochloride",
+   "kind": "COMMON",
+   "substanceId": 10
+  },
+  {
+   "alias": "vitamin b6 (pyridoxal)",
+   "kind": "COMMON",
+   "substanceId": 10
+  },
+  {
+   "alias": "vitamin b6 (pridoxal 5-phosphate)",
+   "kind": "COMMON",
+   "substanceId": 10
+  },
+  {
+   "alias": "thiamine hydrochloride",
+   "kind": "COMMON",
+   "substanceId": 6
+  },
+  {
+   "alias": "thiamine mononitrate",
+   "kind": "COMMON",
+   "substanceId": 6
+  },
+  {
+   "alias": "riboflavin 5-phosphate",
+   "kind": "COMMON",
+   "substanceId": 7
+  },
+  {
+   "alias": "vitamin b9 (methylfolate)",
+   "kind": "COMMON",
+   "substanceId": 12
+  },
+  {
+   "alias": "vitamin b9 (methyltetrahydrofolate)",
+   "kind": "COMMON",
+   "substanceId": 12
+  },
+  {
+   "alias": "vitamin b9 (calcium methyltetrahydrofolate)",
+   "kind": "COMMON",
+   "substanceId": 12
+  },
+  {
+   "alias": "vitamin b9 (folic acid/folate)",
+   "kind": "COMMON",
+   "substanceId": 12
+  },
+  {
+   "alias": "vitamin b9 (mixed)",
+   "kind": "COMMON",
+   "substanceId": 12
+  },
+  {
+   "alias": "5-methyltetrahydrofolate",
+   "kind": "COMMON",
+   "substanceId": 12
+  },
+  {
+   "alias": "l-methylfolate",
+   "kind": "COMMON",
+   "substanceId": 12
+  },
+  {
+   "alias": "metafolin",
+   "kind": "COMMON",
+   "substanceId": 12
+  },
+  {
+   "alias": "quatrefolic",
+   "kind": "COMMON",
+   "substanceId": 12
+  },
+  {
+   "alias": "menaquinone-7",
+   "kind": "COMMON",
+   "substanceId": 5
+  },
+  {
+   "alias": "menaq7",
+   "kind": "COMMON",
+   "substanceId": 5
+  },
+  {
+   "alias": "k2vital",
+   "kind": "COMMON",
+   "substanceId": 5
+  },
+  {
+   "alias": "menaquinone-4",
+   "kind": "COMMON",
+   "substanceId": 5
+  },
+  {
+   "alias": "vitamin k (menaquinone)",
+   "kind": "COMMON",
+   "substanceId": 5
+  },
+  {
+   "alias": "vitamin e (alpha tocopherol)",
+   "kind": "COMMON",
+   "substanceId": 4
+  },
+  {
+   "alias": "alpha-tocopheryl acetate",
+   "kind": "COMMON",
+   "substanceId": 4
+  },
+  {
+   "alias": "d-alpha tocopheryl acetate",
+   "kind": "COMMON",
+   "substanceId": 4
+  },
+  {
+   "alias": "dl-alpha tocopheryl acetate",
+   "kind": "COMMON",
+   "substanceId": 4
+  },
+  {
+   "alias": "all-rac-alpha-tocopheryl acetate",
+   "kind": "COMMON",
+   "substanceId": 4
+  },
+  {
+   "alias": "alpha-tocopherol acetate",
+   "kind": "COMMON",
+   "substanceId": 4
+  },
+  {
+   "alias": "vitamin e (unspecified)",
+   "kind": "COMMON",
+   "substanceId": 4
+  },
+  {
+   "alias": "choline chloride",
+   "kind": "COMMON",
+   "substanceId": 14
+  },
+  {
+   "alias": "doconexent",
+   "kind": "COMMON",
+   "substanceId": 401
+  },
+  {
+   "alias": "docasahexaenoic acid",
+   "kind": "COMMON",
+   "substanceId": 401
+  },
+  {
+   "alias": "docosahexaenoic",
+   "kind": "COMMON",
+   "substanceId": 401
+  },
+  {
+   "alias": "dha (docosahexaenoic acid)",
+   "kind": "COMMON",
+   "substanceId": 401
+  },
+  {
+   "alias": "algal dha",
+   "kind": "COMMON",
+   "substanceId": 401
+  },
+  {
+   "alias": "algal docosahexaenoic acid",
+   "kind": "COMMON",
+   "substanceId": 401
+  },
+  {
+   "alias": "icosapent",
+   "kind": "COMMON",
+   "substanceId": 400
+  },
+  {
+   "alias": "eicosapentanoic acid",
+   "kind": "COMMON",
+   "substanceId": 400
+  },
+  {
+   "alias": "eicosapentaenoic acid ethyl ester",
+   "kind": "COMMON",
+   "substanceId": 400
+  },
+  {
+   "alias": "epa (eicosapentaenoic acid)",
+   "kind": "COMMON",
+   "substanceId": 400
+  },
+  {
+   "alias": "clarinol",
+   "kind": "COMMON",
+   "substanceId": 404
+  },
+  {
+   "alias": "coenzima q-10",
+   "kind": "COMMON",
+   "substanceId": 951
+  },
+  {
+   "alias": "kaneka q10",
+   "kind": "COMMON",
+   "substanceId": 951
+  },
+  {
+   "alias": "coenzyme q10 phytosome",
+   "kind": "COMMON",
+   "substanceId": 951
+  },
+  {
+   "alias": "lipoic acid",
+   "kind": "COMMON",
+   "substanceId": 953
+  },
+  {
+   "alias": "alpha lipoic",
+   "kind": "COMMON",
+   "substanceId": 953
+  },
+  {
+   "alias": "thioctic acid",
+   "kind": "COMMON",
+   "substanceId": 953
+  },
+  {
+   "alias": "6,8-thioctic acid",
+   "kind": "COMMON",
+   "substanceId": 953
+  },
+  {
+   "alias": "alpha-lipoic acid (ala)",
+   "kind": "COMMON",
+   "substanceId": 953
+  },
+  {
+   "alias": "a-gpc",
+   "kind": "COMMON",
+   "substanceId": 963
+  },
+  {
+   "alias": "alpha-glycerophosphocholine",
+   "kind": "COMMON",
+   "substanceId": 963
+  },
+  {
+   "alias": "alpha-glycerylphosphorylcholine",
+   "kind": "COMMON",
+   "substanceId": 963
+  },
+  {
+   "alias": "l-alpha-glycerylphosphorylcholine",
+   "kind": "COMMON",
+   "substanceId": 963
+  },
+  {
+   "alias": "glycerophosphocholine",
+   "kind": "COMMON",
+   "substanceId": 963
+  },
+  {
+   "alias": "alpha glyceryl phosphatidyl choline",
+   "kind": "COMMON",
+   "substanceId": 963
+  },
+  {
+   "alias": "citicholine",
+   "kind": "COMMON",
+   "substanceId": 964
+  },
+  {
+   "alias": "citicoline sodium",
+   "kind": "COMMON",
+   "substanceId": 964
+  },
+  {
+   "alias": "cdp citicoline",
+   "kind": "COMMON",
+   "substanceId": 964
+  },
+  {
+   "alias": "1,3,7-trimethylxanthine",
+   "kind": "COMMON",
+   "substanceId": 855
+  },
+  {
+   "alias": "anhydrous caffeine",
+   "kind": "COMMON",
+   "substanceId": 855
+  },
+  {
+   "alias": "creapure",
+   "kind": "COMMON",
+   "substanceId": 500
+  },
+  {
+   "alias": "buffered creatine",
+   "kind": "COMMON",
+   "substanceId": 500
+  },
+  {
+   "alias": "kre-alkalyn",
+   "kind": "COMMON",
+   "substanceId": 500
+  },
+  {
+   "alias": "creatine monohydrate (creapure)",
+   "kind": "COMMON",
+   "substanceId": 500
+  },
+  {
+   "alias": "betapower",
+   "kind": "COMMON",
+   "substanceId": 518
+  },
+  {
+   "alias": "glycine betaine",
+   "kind": "COMMON",
+   "substanceId": 518
+  },
+  {
+   "alias": "betaine trimethylglycine",
+   "kind": "COMMON",
+   "substanceId": 518
+  },
+  {
+   "alias": "kyowa quality l-citrulline",
+   "kind": "COMMON",
+   "substanceId": 502
+  },
+  {
+   "alias": "l-citrulline (kyowa quality)",
+   "kind": "COMMON",
+   "substanceId": 502
+  },
+  {
+   "alias": "citrusyn",
+   "kind": "COMMON",
+   "substanceId": 502
+  },
+  {
+   "alias": "4-aminobutanoic acid",
+   "kind": "COMMON",
+   "substanceId": 522
+  },
+  {
+   "alias": "5-hydroxy-l-tryptophan",
+   "kind": "COMMON",
+   "substanceId": 521
+  },
+  {
+   "alias": "l-5-htp",
+   "kind": "COMMON",
+   "substanceId": 521
+  },
+  {
+   "alias": "acetyl carnitine",
+   "kind": "COMMON",
+   "substanceId": 517
+  },
+  {
+   "alias": "acetyl l-carnitine hcl",
+   "kind": "COMMON",
+   "substanceId": 517
+  },
+  {
+   "alias": "l-acetyl n-cysteine",
+   "kind": "COMMON",
+   "substanceId": 507
+  },
+  {
+   "alias": "truflex msm",
+   "kind": "COMMON",
+   "substanceId": 956
+  },
+  {
+   "alias": "3,3'-diindolylmethane",
+   "kind": "COMMON",
+   "substanceId": 978
+  },
+  {
+   "alias": "diindolylymethane",
+   "kind": "COMMON",
+   "substanceId": 978
+  },
+  {
+   "alias": "diindolymethane",
+   "kind": "COMMON",
+   "substanceId": 978
+  },
+  {
+   "alias": "glucosamine sulphate",
+   "kind": "COMMON",
+   "substanceId": 954
+  },
+  {
+   "alias": "d-glucosamine sulfate",
+   "kind": "COMMON",
+   "substanceId": 954
+  },
+  {
+   "alias": "d-glucosamine sulphate",
+   "kind": "COMMON",
+   "substanceId": 954
+  },
+  {
+   "alias": "d-glucosamine hcl",
+   "kind": "COMMON",
+   "substanceId": 954
+  },
+  {
+   "alias": "d-glucosamine hydrochloride",
+   "kind": "COMMON",
+   "substanceId": 954
+  },
+  {
+   "alias": "chromax",
+   "kind": "COMMON",
+   "substanceId": 211
+  },
+  {
+   "alias": "chromemate",
+   "kind": "COMMON",
+   "substanceId": 211
+  },
+  {
+   "alias": "chromium polynicotinate",
+   "kind": "COMMON",
+   "substanceId": 211
+  },
+  {
+   "alias": "chromium (iii) picolinate",
+   "kind": "COMMON",
+   "substanceId": 211
+  },
+  {
+   "alias": "chromic picolinate",
+   "kind": "COMMON",
+   "substanceId": 211
+  },
+  {
+   "alias": "chomium picolinate",
+   "kind": "COMMON",
+   "substanceId": 211
+  },
+  {
+   "alias": "magnesium carbonate",
+   "kind": "COMMON",
+   "substanceId": 204
+  },
+  {
+   "alias": "magnesium sulfate",
+   "kind": "COMMON",
+   "substanceId": 204
+  },
+  {
+   "alias": "magnesium taurate",
+   "kind": "COMMON",
+   "substanceId": 204
+  },
+  {
+   "alias": "magnesium malate",
+   "kind": "COMMON",
+   "substanceId": 204
+  },
+  {
+   "alias": "dimagnesium malate",
+   "kind": "COMMON",
+   "substanceId": 204
+  },
+  {
+   "alias": "magtein",
+   "kind": "COMMON",
+   "substanceId": 204
+  },
+  {
+   "alias": "magnesium-l-threonate",
+   "kind": "COMMON",
+   "substanceId": 204
+  },
+  {
+   "alias": "magnesiium",
+   "kind": "COMMON",
+   "substanceId": 204
+  },
+  {
+   "alias": "sodium selenite",
+   "kind": "COMMON",
+   "substanceId": 209
+  },
+  {
+   "alias": "selenium yeast",
+   "kind": "COMMON",
+   "substanceId": 209
+  },
+  {
+   "alias": "l-selenomethionine",
+   "kind": "COMMON",
+   "substanceId": 209
+  },
+  {
+   "alias": "manganese gluconate",
+   "kind": "COMMON",
+   "substanceId": 208
+  },
+  {
+   "alias": "zinc oxide",
+   "kind": "COMMON",
+   "substanceId": 205
+  },
+  {
+   "alias": "zinc acetate",
+   "kind": "COMMON",
+   "substanceId": 205
+  },
+  {
+   "alias": "calcium gluconate",
+   "kind": "COMMON",
+   "substanceId": 202
+  },
+  {
+   "alias": "tricalcium phosphate",
+   "kind": "COMMON",
+   "substanceId": 202
+  },
+  {
+   "alias": "calcium phosphate",
+   "kind": "COMMON",
+   "substanceId": 202
+  },
+  {
+   "alias": "calcium bisglycinate",
+   "kind": "COMMON",
+   "substanceId": 202
+  },
+  {
+   "alias": "carbonyl iron",
+   "kind": "COMMON",
+   "substanceId": 203
+  },
+  {
+   "alias": "iron bisglycinate",
+   "kind": "COMMON",
+   "substanceId": 203
+  },
+  {
+   "alias": "ferrous glycinate",
+   "kind": "COMMON",
+   "substanceId": 203
+  },
+  {
+   "alias": "sodium molybdate",
+   "kind": "COMMON",
+   "substanceId": 212
+  },
+  {
+   "alias": "boric acid",
+   "kind": "COMMON",
+   "substanceId": 213
+  },
+  {
+   "alias": "fructoborate",
+   "kind": "COMMON",
+   "substanceId": 213
+  },
+  {
+   "alias": "boron citrate",
+   "kind": "COMMON",
+   "substanceId": 213
+  },
+  {
+   "alias": "bacopa monniera",
+   "kind": "COMMON",
+   "substanceId": 614
+  },
+  {
+   "alias": "bacognize",
+   "kind": "COMMON",
+   "substanceId": 614
+  },
+  {
+   "alias": "synapsa",
+   "kind": "COMMON",
+   "substanceId": 614
+  },
+  {
+   "alias": "bacomind",
+   "kind": "COMMON",
+   "substanceId": 614
+  },
+  {
+   "alias": "boswellia serrata gum resin extract",
+   "kind": "COMMON",
+   "substanceId": 632
+  },
+  {
+   "alias": "boswellin",
+   "kind": "COMMON",
+   "substanceId": 632
+  },
+  {
+   "alias": "5-loxin",
+   "kind": "COMMON",
+   "substanceId": 632
+  },
+  {
+   "alias": "aflapin",
+   "kind": "COMMON",
+   "substanceId": 632
+  },
+  {
+   "alias": "apresflex",
+   "kind": "COMMON",
+   "substanceId": 632
+  },
+  {
+   "alias": "ashwaganda",
+   "kind": "COMMON",
+   "substanceId": 601
+  },
+  {
+   "alias": "sensoril",
+   "kind": "COMMON",
+   "substanceId": 601
+  },
+  {
+   "alias": "cinnamomum cassia",
+   "kind": "COMMON",
+   "substanceId": 627
+  },
+  {
+   "alias": "cinnamomum verum",
+   "kind": "COMMON",
+   "substanceId": 627
+  },
+  {
+   "alias": "cinnamomum burmannii",
+   "kind": "COMMON",
+   "substanceId": 627
+  },
+  {
+   "alias": "cinnamomum aromaticum",
+   "kind": "COMMON",
+   "substanceId": 627
+  },
+  {
+   "alias": "cinnamon bark",
+   "kind": "COMMON",
+   "substanceId": 627
+  },
+  {
+   "alias": "saigon cinnamon",
+   "kind": "COMMON",
+   "substanceId": 627
+  },
+  {
+   "alias": "matricaria recutita",
+   "kind": "COMMON",
+   "substanceId": 633
+  },
+  {
+   "alias": "matricaria chamomilla",
+   "kind": "COMMON",
+   "substanceId": 633
+  },
+  {
+   "alias": "chamomilla recutita",
+   "kind": "COMMON",
+   "substanceId": 633
+  },
+  {
+   "alias": "camomile",
+   "kind": "COMMON",
+   "substanceId": 633
+  },
+  {
+   "alias": "barrenwort",
+   "kind": "COMMON",
+   "substanceId": 636
+  },
+  {
+   "alias": "epimedium grandiflorum",
+   "kind": "COMMON",
+   "substanceId": 636
+  },
+  {
+   "alias": "epimedium brevicornum",
+   "kind": "COMMON",
+   "substanceId": 636
+  },
+  {
+   "alias": "cowhage",
+   "kind": "COMMON",
+   "substanceId": 664
+  },
+  {
+   "alias": "cowage",
+   "kind": "COMMON",
+   "substanceId": 664
+  },
+  {
+   "alias": "dolichos pruriens",
+   "kind": "COMMON",
+   "substanceId": 664
+  },
+  {
+   "alias": "plantago ovata",
+   "kind": "COMMON",
+   "substanceId": 969
+  },
+  {
+   "alias": "psyllium seed husk",
+   "kind": "COMMON",
+   "substanceId": 969
+  },
+  {
+   "alias": "blond psyllium",
+   "kind": "COMMON",
+   "substanceId": 969
+  },
+  {
+   "alias": "black psyllium",
+   "kind": "COMMON",
+   "substanceId": 969
+  },
+  {
+   "alias": "arthrospira platensis",
+   "kind": "COMMON",
+   "substanceId": 630
+  },
+  {
+   "alias": "arthrospira maxima",
+   "kind": "COMMON",
+   "substanceId": 630
+  },
+  {
+   "alias": "cynara scolymus",
+   "kind": "COMMON",
+   "substanceId": 659
+  },
+  {
+   "alias": "black cumin",
+   "kind": "COMMON",
+   "substanceId": 668
+  },
+  {
+   "alias": "black caraway",
+   "kind": "COMMON",
+   "substanceId": 668
+  },
+  {
+   "alias": "eurycoma",
+   "kind": "COMMON",
+   "substanceId": 612
+  },
+  {
+   "alias": "tongkat ali root",
+   "kind": "COMMON",
+   "substanceId": 612
+  },
+  {
+   "alias": "holy basil herb",
+   "kind": "COMMON",
+   "substanceId": 651
+  },
+  {
+   "alias": "east indian basil",
+   "kind": "COMMON",
+   "substanceId": 651
+  },
+  {
+   "alias": "chinese licorice",
+   "kind": "COMMON",
+   "substanceId": 684
+  },
+  {
+   "alias": "glycyrrhiza uralensis",
+   "kind": "COMMON",
+   "substanceId": 684
+  },
+  {
+   "alias": "glycyrrhiza inflata",
+   "kind": "COMMON",
+   "substanceId": 684
+  },
+  {
+   "alias": "english lavender",
+   "kind": "COMMON",
+   "substanceId": 663
+  },
+  {
+   "alias": "lavandula angustifolia",
+   "kind": "COMMON",
+   "substanceId": 663
+  },
+  {
+   "alias": "ac-11",
+   "kind": "COMMON",
+   "substanceId": 680
+  },
+  {
+   "alias": "ginseng, panax",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 610
+  },
+  {
+   "alias": "ginseng, oriental",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 610
+  },
+  {
+   "alias": "ginseng panax",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 610
+  },
+  {
+   "alias": "panax ginseng extract",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 610
+  },
+  {
+   "alias": "ginseng, american",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 638
+  },
+  {
+   "alias": "hmb hydroxymethylbutyrate",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 510
+  },
+  {
+   "alias": "calcium hydroxymethylbutyrate",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 510
+  },
+  {
+   "alias": "calcium beta-hydroxy-beta-methylbutyrate monohydrate",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 510
+  },
+  {
+   "alias": "myhmb",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 510
+  },
+  {
+   "alias": "cahmb",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 510
+  },
+  {
+   "alias": "chondroitin (unspecified)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 955
+  },
+  {
+   "alias": "chondroitin 4-sulfate",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 955
+  },
+  {
+   "alias": "chondroitin 6-sulfate",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 955
+  },
+  {
+   "alias": "hyaluronic acid (ha)",
+   "kind": "COMMON",
+   "substanceId": 957
+  },
+  {
+   "alias": "beta-glucans",
+   "kind": "COMMON",
+   "substanceId": 977
+  },
+  {
+   "alias": "1,3/1,6 beta-glucan",
+   "kind": "COMMON",
+   "substanceId": 977
+  },
+  {
+   "alias": "1,3/1,6 beta-d-glucans",
+   "kind": "COMMON",
+   "substanceId": 977
+  },
+  {
+   "alias": "3-aminopropanoic acid",
+   "kind": "COMMON",
+   "substanceId": 504
+  },
+  {
+   "alias": "iodide",
+   "kind": "COMMON",
+   "substanceId": 210
+  },
+  {
+   "alias": "pyridoxine (vitamin b6)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 10
+  },
+  {
+   "alias": "vitamin b1 (thiamine)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 6
+  },
+  {
+   "alias": "vitamin b1 (thiamin disulfide)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 6
+  },
+  {
+   "alias": "vitamin b1 (thiamin pyrophosphate)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 6
+  },
+  {
+   "alias": "vitamin b1 (thiamine hcl)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 6
+  },
+  {
+   "alias": "vitamin b1 (thiamine hydrochloride)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 6
+  },
+  {
+   "alias": "vitamin b1 (thiamine monohydrate)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 6
+  },
+  {
+   "alias": "vitamin b1 (thiamine mononitrate)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 6
+  },
+  {
+   "alias": "vitamin b1 (thiamine pyrophosphate)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 6
+  },
+  {
+   "alias": "vitamin b12 (methylcobalamin)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 13
+  },
+  {
+   "alias": "vitamin b2 (riboflavin phosphate)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 7
+  },
+  {
+   "alias": "vitamin b2 (riboflavin)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 7
+  },
+  {
+   "alias": "vitamin b2 (riboflavin 5-phosphate)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 7
+  },
+  {
+   "alias": "vitamin b2 (riboflavin selenite)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 7
+  },
+  {
+   "alias": "vitamin b3 (inositol hexanicotinate)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 8
+  },
+  {
+   "alias": "vitamin b3 (niacinamide)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 8
+  },
+  {
+   "alias": "vitamin b3 (nicotinamide riboside)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 966
+  },
+  {
+   "alias": "vitamin b5 (unspecified)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 9
+  },
+  {
+   "alias": "vitamin b6 (pyridoxine hcl)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 10
+  },
+  {
+   "alias": "vitamin b6 (not specified)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 10
+  },
+  {
+   "alias": "vitamin b6 (pyridoxal 5 phosphate)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 10
+  },
+  {
+   "alias": "vitamin b6 (pyridoxal 5-phosphate)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 10
+  },
+  {
+   "alias": "vitamin b6 (pyridoxamine hcl)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 10
+  },
+  {
+   "alias": "vitamin b6 (pyridoxamine)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 10
+  },
+  {
+   "alias": "vitamin b6 (pyridoxine 5-phosphate)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 10
+  },
+  {
+   "alias": "vitamin b6 (pyridoxine hydrochloride)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 10
+  },
+  {
+   "alias": "vitamin b6 (pyridoxine phosphate)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 10
+  },
+  {
+   "alias": "vitamin b6 (pyridoxine)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 10
+  },
+  {
+   "alias": "vitamin b6 (unspecified)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 10
+  },
+  {
+   "alias": "vitamin b6 (various)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 10
+  },
+  {
+   "alias": "vitamin b9 (5-methyltetrahydrofolate)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 12
+  },
+  {
+   "alias": "vitamin b9 (folate)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 12
+  },
+  {
+   "alias": "vitamin b9 (calcium methylfolate)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 12
+  },
+  {
+   "alias": "vitamin b9 (folic acid)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 12
+  },
+  {
+   "alias": "vitamin c (ascorbyl palmitate)",
+   "kind": "INGREDIENT_GROUP",
+   "substanceId": 2
+  },
+  {
+   "alias": "vitamin e (mixed)",
+   "kind": "COMMON",
+   "substanceId": 4
+  },
+  {
+   "alias": "vitamin e (mixed tocopherols)",
+   "kind": "COMMON",
+   "substanceId": 4
+  },
+  {
+   "alias": "alpha gpc 50%",
+   "kind": "COMMON",
+   "substanceId": 963
+  },
+  {
+   "alias": "alphasize alpha gpc 50%",
+   "kind": "COMMON",
+   "substanceId": 963
+  },
+  {
+   "alias": "alpha gpc 50% powder",
+   "kind": "COMMON",
+   "substanceId": 963
+  },
+  {
+   "alias": "epigallocatechin gallate (egcg)",
+   "kind": "COMMON",
+   "substanceId": 621
+  },
+  {
+   "alias": "epigallocatechin-3-gallate",
+   "kind": "COMMON",
+   "substanceId": 621
+  },
+  {
+   "alias": "magnesium glycinate",
+   "kind": "COMMON",
+   "substanceId": 204
+  },
+  {
+   "alias": "magnesium chloride",
+   "kind": "COMMON",
+   "substanceId": 204
+  },
+  {
+   "alias": "magnesium sulfate heptahydrate",
+   "kind": "COMMON",
+   "substanceId": 204
+  },
+  {
+   "alias": "ferrous gluconate",
+   "kind": "COMMON",
+   "substanceId": 203
+  },
+  {
+   "alias": "zinc sulfate",
+   "kind": "COMMON",
+   "substanceId": 205
+  },
+  {
+   "alias": "potassium citrate",
+   "kind": "COMMON",
+   "substanceId": 201
+  },
+  {
+   "alias": "sodium molybdate dihydrate",
+   "kind": "COMMON",
+   "substanceId": 212
+  },
+  {
+   "alias": "curcumin",
+   "kind": "COMMON",
+   "substanceId": 600
+  },
+  {
+   "alias": "nr",
+   "kind": "COMMON",
+   "substanceId": 966
   }
  ],
  "forms": [
@@ -7179,6 +13115,312 @@
    "name": "Menaquinone-4 (MK-4)",
    "elementalFraction": 1.0,
    "note": "Vitamin K2 vitamer; counts 1:1 toward vitamin K, short half-life"
+  },
+  {
+   "substanceId": 213,
+   "name": "Calcium fructoborate",
+   "elementalFraction": 0.0279,
+   "note": "Pure compound C24H40B2CaO24 (774.3): 2 x 10.81 B = 2.79%. Commercial FruiteX-B lots can differ; label usually states mg boron separately."
+  },
+  {
+   "substanceId": 1012,
+   "name": "Synephrine HCl",
+   "elementalFraction": 0.821,
+   "note": "p-synephrine 167.20 / HCl salt 203.66 (PubChem)."
+  },
+  {
+   "substanceId": 210,
+   "name": "Potassium iodide",
+   "elementalFraction": 0.7645,
+   "note": "I 126.904 / KI 166.003."
+  },
+  {
+   "substanceId": 209,
+   "name": "Selenomethionine",
+   "elementalFraction": 0.4027,
+   "note": "Se 78.971 / 196.12."
+  },
+  {
+   "substanceId": 209,
+   "name": "Sodium selenite",
+   "elementalFraction": 0.4566,
+   "note": "Se 78.971 / Na2SeO3 172.95."
+  },
+  {
+   "substanceId": 211,
+   "name": "Chromium picolinate",
+   "elementalFraction": 0.1243,
+   "note": "Cr 51.996 / 418.3."
+  },
+  {
+   "substanceId": 207,
+   "name": "Copper gluconate",
+   "elementalFraction": 0.14,
+   "note": "Cu 63.546 / 453.84 (anhydrous)."
+  },
+  {
+   "substanceId": 208,
+   "name": "Manganese gluconate",
+   "elementalFraction": 0.1234,
+   "note": "Mn 54.938 / 445.23 (anhydrous)."
+  },
+  {
+   "substanceId": 205,
+   "name": "Zinc oxide",
+   "elementalFraction": 0.8032,
+   "note": "Zn 65.38 / ZnO 81.4."
+  },
+  {
+   "substanceId": 202,
+   "name": "Calcium gluconate",
+   "elementalFraction": 0.0931,
+   "note": "Ca 40.078 / 430.37 (anhydrous)."
+  },
+  {
+   "substanceId": 202,
+   "name": "Tricalcium phosphate",
+   "elementalFraction": 0.3876,
+   "note": "3 Ca 120.234 / 310.18."
+  },
+  {
+   "substanceId": 204,
+   "name": "Magnesium carbonate",
+   "elementalFraction": 0.2883,
+   "note": "Mg 24.305 / MgCO3 84.31 (basic magnesium carbonate differs)."
+  },
+  {
+   "substanceId": 204,
+   "name": "Magnesium sulfate heptahydrate",
+   "elementalFraction": 0.0986,
+   "note": "Mg 24.305 / 246.48 (Epsom salt)."
+  },
+  {
+   "substanceId": 204,
+   "name": "Magnesium taurate",
+   "elementalFraction": 0.0892,
+   "note": "Mg 24.305 / 272.6."
+  },
+  {
+   "substanceId": 212,
+   "name": "Sodium molybdate dihydrate",
+   "elementalFraction": 0.3966,
+   "note": "Mo 95.95 / 241.96."
+  },
+  {
+   "substanceId": 213,
+   "name": "Boric acid",
+   "elementalFraction": 0.1748,
+   "note": "B 10.81 / 61.84."
+  },
+  {
+   "substanceId": 204,
+   "name": "Mag glycinate",
+   "elementalFraction": 0.141,
+   "note": null
+  },
+  {
+   "substanceId": 204,
+   "name": "Magnesium threonate",
+   "elementalFraction": 0.072,
+   "note": null
+  },
+  {
+   "substanceId": 203,
+   "name": "Iron bisglycinate",
+   "elementalFraction": 0.2,
+   "note": null
+  },
+  {
+   "substanceId": 209,
+   "name": "L-selenomethionine",
+   "elementalFraction": 0.4027,
+   "note": null
+  },
+  {
+   "substanceId": 211,
+   "name": "Chromium (III) picolinate",
+   "elementalFraction": 0.1243,
+   "note": null
+  },
+  {
+   "substanceId": 211,
+   "name": "Chromic picolinate",
+   "elementalFraction": 0.1243,
+   "note": null
+  },
+  {
+   "substanceId": 211,
+   "name": "Chomium picolinate",
+   "elementalFraction": 0.1243,
+   "note": null
+  },
+  {
+   "substanceId": 1012,
+   "name": "Synephrine hydrochloride",
+   "elementalFraction": 0.821,
+   "note": null
+  },
+  {
+   "substanceId": 963,
+   "name": "Alpha GPC 50%",
+   "elementalFraction": 0.5,
+   "note": "The label itself says 50%."
+  },
+  {
+   "substanceId": 963,
+   "name": "Alpha GPC 50% powder",
+   "elementalFraction": 0.5,
+   "note": "The label itself says 50%."
+  },
+  {
+   "substanceId": 963,
+   "name": "GPCgold (Alpha GPC 50%)",
+   "elementalFraction": 0.5,
+   "note": "The label itself says 50%."
+  },
+  {
+   "substanceId": 963,
+   "name": "AlphaSize Alpha GPC 50%",
+   "elementalFraction": 0.5,
+   "note": "The label itself says 50%."
+  },
+  {
+   "substanceId": 1345,
+   "name": "Sodium butyrate",
+   "elementalFraction": null,
+   "note": null
+  },
+  {
+   "substanceId": 1345,
+   "name": "Calcium magnesium butyrate",
+   "elementalFraction": null,
+   "note": null
+  },
+  {
+   "substanceId": 202,
+   "name": "Calcium phosphate",
+   "elementalFraction": null,
+   "note": "No share on record, so the weight is not counted."
+  },
+  {
+   "substanceId": 202,
+   "name": "Calcium bisglycinate",
+   "elementalFraction": null,
+   "note": "No share on record, so the weight is not counted."
+  },
+  {
+   "substanceId": 203,
+   "name": "Ferrous glycinate",
+   "elementalFraction": null,
+   "note": "No share on record, so the weight is not counted."
+  },
+  {
+   "substanceId": 204,
+   "name": "Magnesium sulfate",
+   "elementalFraction": null,
+   "note": "No share on record, so the weight is not counted."
+  },
+  {
+   "substanceId": 204,
+   "name": "Dimagnesium malate",
+   "elementalFraction": null,
+   "note": "No share on record, so the weight is not counted."
+  },
+  {
+   "substanceId": 204,
+   "name": "Magtein",
+   "elementalFraction": null,
+   "note": "No share on record, so the weight is not counted."
+  },
+  {
+   "substanceId": 205,
+   "name": "Zinc acetate",
+   "elementalFraction": null,
+   "note": "No share on record, so the weight is not counted."
+  },
+  {
+   "substanceId": 209,
+   "name": "Selenium yeast",
+   "elementalFraction": null,
+   "note": "No share on record, so the weight is not counted."
+  },
+  {
+   "substanceId": 210,
+   "name": "Iodide",
+   "elementalFraction": null,
+   "note": "No share on record, so the weight is not counted."
+  },
+  {
+   "substanceId": 211,
+   "name": "Chromax",
+   "elementalFraction": null,
+   "note": "No share on record, so the weight is not counted."
+  },
+  {
+   "substanceId": 211,
+   "name": "Chromemate",
+   "elementalFraction": null,
+   "note": "No share on record, so the weight is not counted."
+  },
+  {
+   "substanceId": 211,
+   "name": "Chromium polynicotinate",
+   "elementalFraction": null,
+   "note": "No share on record, so the weight is not counted."
+  },
+  {
+   "substanceId": 212,
+   "name": "Sodium molybdate",
+   "elementalFraction": null,
+   "note": "No share on record, so the weight is not counted."
+  },
+  {
+   "substanceId": 213,
+   "name": "Fructoborate",
+   "elementalFraction": null,
+   "note": "No share on record, so the weight is not counted."
+  },
+  {
+   "substanceId": 213,
+   "name": "Boron citrate",
+   "elementalFraction": null,
+   "note": "No share on record, so the weight is not counted."
+  },
+  {
+   "substanceId": 216,
+   "name": "Bamboo silica",
+   "elementalFraction": null,
+   "note": "No share on record, so the weight is not counted."
+  },
+  {
+   "substanceId": 216,
+   "name": "Orthosilicic acid",
+   "elementalFraction": null,
+   "note": "No share on record, so the weight is not counted."
+  },
+  {
+   "substanceId": 216,
+   "name": "Silica",
+   "elementalFraction": null,
+   "note": "No share on record, so the weight is not counted."
+  },
+  {
+   "substanceId": 217,
+   "name": "Strontium citrate",
+   "elementalFraction": null,
+   "note": "No share on record, so the weight is not counted."
+  },
+  {
+   "substanceId": 218,
+   "name": "Lithium orotate",
+   "elementalFraction": null,
+   "note": "No share on record, so the weight is not counted."
+  },
+  {
+   "substanceId": 219,
+   "name": "Vanadyl sulfate",
+   "elementalFraction": null,
+   "note": "No share on record, so the weight is not counted."
   }
  ],
  "limits": [
