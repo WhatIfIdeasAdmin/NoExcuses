@@ -13003,6 +13003,156 @@
    "alias": "omega-3 fish oil",
    "kind": "COMMON",
    "substanceId": 421
+  },
+  {
+   "alias": "glp-1 s",
+   "kind": "COMMON",
+   "substanceId": 704
+  },
+  {
+   "alias": "glp1-s",
+   "kind": "COMMON",
+   "substanceId": 704
+  },
+  {
+   "alias": "glp-1s",
+   "kind": "COMMON",
+   "substanceId": 704
+  },
+  {
+   "alias": "glp1s",
+   "kind": "COMMON",
+   "substanceId": 704
+  },
+  {
+   "alias": "sema",
+   "kind": "COMMON",
+   "substanceId": 704
+  },
+  {
+   "alias": "glp-2 t",
+   "kind": "COMMON",
+   "substanceId": 705
+  },
+  {
+   "alias": "glp2-t",
+   "kind": "COMMON",
+   "substanceId": 705
+  },
+  {
+   "alias": "glp-2t",
+   "kind": "COMMON",
+   "substanceId": 705
+  },
+  {
+   "alias": "glp2t",
+   "kind": "COMMON",
+   "substanceId": 705
+  },
+  {
+   "alias": "glp-2 tz",
+   "kind": "COMMON",
+   "substanceId": 705
+  },
+  {
+   "alias": "glp2-tz",
+   "kind": "COMMON",
+   "substanceId": 705
+  },
+  {
+   "alias": "tirz",
+   "kind": "COMMON",
+   "substanceId": 705
+  },
+  {
+   "alias": "glp-3 r",
+   "kind": "COMMON",
+   "substanceId": 706
+  },
+  {
+   "alias": "glp3-r",
+   "kind": "COMMON",
+   "substanceId": 706
+  },
+  {
+   "alias": "glp-3r",
+   "kind": "COMMON",
+   "substanceId": 706
+  },
+  {
+   "alias": "glp3r",
+   "kind": "COMMON",
+   "substanceId": 706
+  },
+  {
+   "alias": "glp-3 reta",
+   "kind": "COMMON",
+   "substanceId": 706
+  },
+  {
+   "alias": "cagri",
+   "kind": "COMMON",
+   "substanceId": 729
+  },
+  {
+   "alias": "tesa",
+   "kind": "COMMON",
+   "substanceId": 707
+  },
+  {
+   "alias": "ipa",
+   "kind": "COMMON",
+   "substanceId": 702
+  },
+  {
+   "alias": "cjc-1295 no dac",
+   "kind": "COMMON",
+   "substanceId": 736
+  },
+  {
+   "alias": "cjc no dac",
+   "kind": "COMMON",
+   "substanceId": 736
+  },
+  {
+   "alias": "cjc-1295 without dac",
+   "kind": "COMMON",
+   "substanceId": 736
+  },
+  {
+   "alias": "mod grf",
+   "kind": "COMMON",
+   "substanceId": 736
+  },
+  {
+   "alias": "bpc",
+   "kind": "COMMON",
+   "substanceId": 700
+  },
+  {
+   "alias": "tb",
+   "kind": "COMMON",
+   "substanceId": 701
+  },
+  {
+   "alias": "mots",
+   "kind": "COMMON",
+   "substanceId": 713
+  },
+  {
+   "alias": "cjc/ipa",
+   "kind": "COMMON",
+   "substanceId": 747
+  },
+  {
+   "alias": "tesa/ipa",
+   "kind": "COMMON",
+   "substanceId": 748
+  },
+  {
+   "alias": "bpc/tb",
+   "kind": "COMMON",
+   "substanceId": 746
   }
  ],
  "forms": [
