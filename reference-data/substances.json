@@ -5461,6 +5461,36 @@
   },
   {
    "substanceId": 510,
+   "alias": "calcium b-hydroxy b-methylbutyrate",
+   "kind": "COMMON"
+  },
+  {
+   "substanceId": 510,
+   "alias": "calcium b-hydroxy b-methylbutyrate monohydrate",
+   "kind": "COMMON"
+  },
+  {
+   "substanceId": 510,
+   "alias": "calcium beta-hydroxy beta-methylbutyrate",
+   "kind": "COMMON"
+  },
+  {
+   "substanceId": 510,
+   "alias": "calcium beta-hydroxy beta-methylbutyrate monohydrate",
+   "kind": "COMMON"
+  },
+  {
+   "substanceId": 510,
+   "alias": "calcium β-hydroxy β-methylbutyrate",
+   "kind": "COMMON"
+  },
+  {
+   "substanceId": 510,
+   "alias": "calcium β-hydroxy β-methylbutyrate monohydrate",
+   "kind": "COMMON"
+  },
+  {
+   "substanceId": 510,
    "alias": "hmb",
    "kind": "INGREDIENT_GROUP"
   },
