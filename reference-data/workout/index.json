@@ -1,10 +1,10 @@
 {
  "format": 1,
- "dataVersion": 2,
- "file": "workout-data-2.json",
- "bytes": 1374254,
- "sha256": "e5771a40efbf0ea399a01ad780284b45c558ad2d8c294f3c8d5e9aaff3f5d0a2",
- "built": "2026-12-30",
+ "dataVersion": 3,
+ "file": "workout-data-3.json",
+ "bytes": 1414272,
+ "sha256": "a19b3d2a5fac49a271c08b3e16da90c033f34465d556cd77616a71d9b1db27c2",
+ "built": "2026-12-31",
  "counts": {
   "muscles": 95,
   "equipmentTypes": 22,
@@ -14,7 +14,7 @@
   "joints": 25,
   "movements": 32,
   "places": 27,
-  "measures": 16,
+  "measures": 26,
   "links": 0,
   "exercises": 621
  }
